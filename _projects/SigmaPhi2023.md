@@ -12,7 +12,6 @@ The [SigmaPhi 2023](http://www.sigmaphi.polito.it) international conference in C
 
 I presented in the session **Non-Extensive Statistical Mechanics and Kappa Distributions: Theory and Applications in Space, Plasma, and Complexity Sciences**. Collisionless space plasmas are not in thermal equilibrium, so their particles and fields are typically described by kappa distributions with heavy tails rather than by Maxwellians. The session covered the theory of kappa distributions, their effects on plasma processes, and their use in data analyses and simulations of geophysical, space, and astrophysical plasmas.
 
-
 ### My contribution
 
 <u>Poster:</u> _Magnetospheric Multiscale Observations of Kappa Distributions in the Magnetosheath on Small Scales_

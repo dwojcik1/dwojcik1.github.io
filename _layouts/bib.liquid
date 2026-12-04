@@ -95,10 +95,12 @@
         {% endif %}
         {%- if author_is_self -%}
           {%- if coauthor_url -%}
-            <a class="self-author" href="{{ coauthor_url }}"><em>
+            <a class="self-author" href="{{ coauthor_url }}"
+              ><em>
                 {{- author.first }}
                 {{ author_last_html -}}
-              </em></a>
+              </em></a
+            >
           {%- else -%}
             <em>
               {{- author.first }}
@@ -126,7 +128,19 @@
             {%- assign clean_last_name = author_last_name | downcase | remove_accents -%}
             {%- assign self_url = site.data.coauthors[clean_last_name][0].url -%}
             , et al., incl.
-            {% if self_url %}<a class="self-author" href="{{ self_url }}"><em>{{ author.first }} {{ author.last }}</em></a>{% else %}<em>{{ author.first }} {{ author.last }}</em>{% endif %}
+            {% if self_url -%}
+              <a class="self-author" href="{{ self_url }}"
+                ><em>
+                  {{- author.first }}
+                  {{ author.last -}}
+                </em></a
+              >
+            {%- else -%}
+              <em>
+                {{- author.first }}
+                {{ author.last -}}
+              </em>
+            {%- endif %}
             {%- break -%}
           {%- endif -%}
         {%- endfor -%}
@@ -408,7 +422,7 @@
       <div class="bibtex hidden">
         {% highlight bibtex %}
         {{- entry.bibtex | hideCustomBibtex -}}
-        {% endhighlight %}
+      {% endhighlight %}
       </div>
     {% endif %}
 

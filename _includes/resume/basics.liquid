@@ -17,11 +17,13 @@
           <a href="{{ content[1] }}" target="_blank" rel="noopener noreferrer">{{ content[1] }}</a>
         {% elsif content[0] == 'email' %}
           {% for address in content[1] %}
-            <a href="mailto:{{ address }}" target="_blank">{{ address }}</a>{% unless forloop.last %}<br>{% endunless %}
+            <a href="mailto:{{ address }}" target="_blank">{{ address }}</a>
+            {%- unless forloop.last %}<br>{% endunless %}
           {% endfor %}
         {% elsif content[0] == 'affiliations' %}
           {% for item in content[1] %}
-            {{ item }}{% unless forloop.last %}<br>{% endunless %}
+            {{ item -}}
+            {%- unless forloop.last %}<br>{% endunless %}
           {% endfor %}
         {% elsif content[0] == 'phone' %}
           <a href="tel:{{ content[1] }}">{{ content[1] }}</a>

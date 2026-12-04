@@ -10,7 +10,6 @@ related_publications: true
 
 The joint [Cluster - Plasma Observatory Workshop](https://plasma-observatory.inaf.it/cluster-plasma-observatory-workshop/) in Paris brought together the community of ESA's Cluster mission, which ended in 2024 after almost 25 years of four-spacecraft measurements, and the team of the proposed ESA **Plasma Observatory** mission, which would measure near-Earth plasma simultaneously at seven points spanning fluid and ion scales.
 
-
 ### My contribution
 
 <u>Invited talk:</u> _Universality of Markovian Turbulence in Earth's Magnetosphere Based on MMS Data_

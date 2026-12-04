@@ -10,7 +10,6 @@ related_publications: true
 
 The [16th Chaotic Modeling and Simulation International Conference (CHAOS 2023)](http://www.cmsim.org/chaos2023.html) is an international forum on nonlinear dynamics, chaos and fractals and their applications across the natural sciences and engineering, held in person in Heraklion and online.
 
-
 ### My contribution
 
 <u>Talk:</u> _Fokker-Planck Statistical Analysis of Turbulence on Kinetic Scales_

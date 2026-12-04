@@ -10,7 +10,6 @@ related_publications: true
 
 The [46th COSPAR Scientific Assembly](https://www.cospar-assembly.org) in Florence is the biennial meeting of the Committee on Space Research, covering all of space science, from the Earth's environment and the heliosphere to astrophysics and cosmology.
 
-
 ### My contribution
 
 <u>Contribution (session E1.22: Euclid, a Vast View of the Universe):</u> _From Homogeneity to Multifractality in the Distribution of Distant Galaxies_

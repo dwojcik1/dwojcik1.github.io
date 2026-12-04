@@ -8,18 +8,18 @@ Built with [Jekyll](https://jekyllrb.com) and the [al-folio](https://github.com/
 
 ## Where things live
 
-| What | File(s) |
-| --- | --- |
-| Home page (bio, group, research, affiliations) | `_pages/about.md` |
-| News items on the home page | `_news/*.md` |
-| Publications (all lists, selected papers, conference references) | `_bibliography/papers.bib` |
-| PDFs (papers, posters, slides, CV) | `assets/pdf/` |
-| Conferences & Projects page (tabs by year) | `_pages/projects.md` + one file per conference in `_projects/` (`category: "YYYY"`) |
-| CV page | `assets/json/resume.json` (+ `assets/pdf/CV_Dariusz_Wojcik.pdf`) |
-| Teaching | `_pages/teaching.md` |
-| Co-author links in author lists | `_data/coauthors.yml` |
-| Social links | `_data/socials.yml` |
-| Custom styles | `_sass/_custom.scss` |
+| What                                                             | File(s)                                                                             |
+| ---------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| Home page (bio, group, research, affiliations)                   | `_pages/about.md`                                                                   |
+| News items on the home page                                      | `_news/*.md`                                                                        |
+| Publications (all lists, selected papers, conference references) | `_bibliography/papers.bib`                                                          |
+| PDFs (papers, posters, slides, CV)                               | `assets/pdf/`                                                                       |
+| Conferences & Projects page (tabs by year)                       | `_pages/projects.md` + one file per conference in `_projects/` (`category: "YYYY"`) |
+| CV page                                                          | `assets/json/resume.json` (+ `assets/pdf/CV_Dariusz_Wojcik.pdf`)                    |
+| Teaching                                                         | `_pages/teaching.md`                                                                |
+| Co-author links in author lists                                  | `_data/coauthors.yml`                                                               |
+| Social links                                                     | `_data/socials.yml`                                                                 |
+| Custom styles                                                    | `_sass/_custom.scss`                                                                |
 
 ### Adding a conference
 

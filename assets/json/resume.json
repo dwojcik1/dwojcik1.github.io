@@ -7,10 +7,7 @@
       "Universities Space Research Association, Washington, DC, USA",
       "Space Research Centre, Polish Academy of Sciences, Warsaw, Poland"
     ],
-    "email": [
-      "dwojcik@cbk.waw.pl",
-      "dariusz.a.wojcik@nasa.gov"
-    ],
+    "email": ["dwojcik@cbk.waw.pl", "dariusz.a.wojcik@nasa.gov"],
     "image": "",
     "url": "https://dwojcik1.github.io",
     "summary": "Applied mathematician and space plasma physicist. I study turbulence in the solar wind and Earth's magnetosphere: how energy cascades from fluid to ion and electron kinetic scales, where the cascade is universal and where local processes such as shocks and magnetic reconnection take over, and how the energy is finally dissipated into plasma heating and particle acceleration. I work mainly with high-resolution, multi-spacecraft data from NASA's Magnetospheric Multiscale (MMS) mission, and also with THEMIS, GOES, Cluster and Parker Solar Probe data, using stochastic and statistical models of the cascade as tools, and I also study the large-scale clustering of galaxies. Author of peer-reviewed papers in ApJ, ApJS, JGR: Space Physics, Physical Review E, MNRAS and Scientific Reports.",
@@ -38,9 +35,7 @@
       "startDate": "2026-11-01",
       "endDate": "present",
       "summary": "Heliophysics Science Division, Code 670. Sponsors: Dr. David G. Sibeck and Dr. John C. Dorelli.",
-      "highlights": [
-        "Task: Universality and complexity in space turbulence: a multi-mission, multi-scale stochastic and machine-learning approach."
-      ]
+      "highlights": ["Task: Universality and complexity in space turbulence: a multi-mission, multi-scale stochastic and machine-learning approach."]
     },
     {
       "name": "Universities Space Research Association",
@@ -50,9 +45,7 @@
       "startDate": "2026-11-01",
       "endDate": "present",
       "summary": "",
-      "highlights": [
-        "Task: Universality and complexity in space turbulence: a multi-mission, multi-scale stochastic and machine-learning approach."
-      ]
+      "highlights": ["Task: Universality and complexity in space turbulence: a multi-mission, multi-scale stochastic and machine-learning approach."]
     },
     {
       "name": "Space Research Centre, Polish Academy of Sciences",
@@ -122,10 +115,7 @@
       "startDate": "2016-10-01",
       "endDate": "2019-07-01",
       "score": "5",
-      "courses": [
-        "Thesis: \"Mathematical Modeling of the Heartbeat\". With Honors (Cum Laude).",
-        "Rector's Scholarship."
-      ]
+      "courses": ["Thesis: \"Mathematical Modeling of the Heartbeat\". With Honors (Cum Laude).", "Rector's Scholarship."]
     }
   ],
   "certificates": [
@@ -221,54 +211,25 @@
       "name": "Mathematics",
       "level": "Master",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Statistics",
-        "Probability Theory",
-        "Data Analysis",
-        "Differential Equations",
-        "Dynamical Systems"
-      ]
+      "keywords": ["Statistics", "Probability Theory", "Data Analysis", "Differential Equations", "Dynamical Systems"]
     },
     {
       "name": "Programming",
       "level": "Master",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "R",
-        "Python",
-        "SQL",
-        "Mathematica",
-        "IDL"
-      ]
+      "keywords": ["R", "Python", "SQL", "Mathematica", "IDL"]
     },
     {
       "name": "Tools",
       "level": "Master",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "MATLAB",
-        "TeX",
-        "Streamlit",
-        "Git",
-        "SPEDAS",
-        "PlasmaPy",
-        "AstroPy",
-        "SpacePy",
-        "CDFlib"
-      ]
+      "keywords": ["MATLAB", "TeX", "Streamlit", "Git", "SPEDAS", "PlasmaPy", "AstroPy", "SpacePy", "CDFlib"]
     },
     {
       "name": "Soft Skills",
       "level": "Master",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Problem-solving",
-        "Growth Mindset",
-        "Critical Thinking",
-        "Adaptability",
-        "Communication",
-        "Attention to Detail"
-      ]
+      "keywords": ["Problem-solving", "Growth Mindset", "Critical Thinking", "Adaptability", "Communication", "Attention to Detail"]
     }
   ],
   "languages": [
@@ -310,21 +271,12 @@
     {
       "name": "Astrophysics",
       "icon": "fa-solid fa-tag",
-      "keywords": [
-        "Galaxy clustering",
-        "Large-scale structure",
-        "Astrophysical plasmas"
-      ]
+      "keywords": ["Galaxy clustering", "Large-scale structure", "Astrophysical plasmas"]
     },
     {
       "name": "Methods",
       "icon": "fa-solid fa-tag",
-      "keywords": [
-        "Stochastic modeling",
-        "Statistical physics",
-        "Machine learning",
-        "Data analysis"
-      ]
+      "keywords": ["Stochastic modeling", "Statistical physics", "Machine learning", "Data analysis"]
     }
   ],
   "references": [
@@ -359,9 +311,7 @@
       "name": "Turbulence and Magnetic Reconnection in Earth's Space Environment",
       "summary": "Doctoral scholarship holder. Analysis of high-resolution MMS mission data to study turbulence and reconnection in the solar wind and magnetosphere.",
       "organization": "National Science Centre, Poland (NCN)",
-      "highlights": [
-        "Grant No. 2021/41/B/ST10/00823"
-      ],
+      "highlights": ["Grant No. 2021/41/B/ST10/00823"],
       "startDate": "2022-01-01",
       "endDate": "2025-07-01",
       "url": "https://www.ncn.gov.pl/en"
@@ -369,9 +319,7 @@
     {
       "name": "MMS Turbulence Lab",
       "summary": "Open web application for browsing, slicing and analyzing MMS turbulence data in the browser.",
-      "highlights": [
-        "Python, Streamlit"
-      ],
+      "highlights": ["Python, Streamlit"],
       "startDate": "2025-01-01",
       "endDate": "present",
       "url": "https://mms-data-slicer.streamlit.app"

@@ -12,6 +12,7 @@ social: true # includes social icons at the bottom of the page
 
 {% assign total_citations = 0 %}
 {% for paper in site.data.citations.papers %}{% assign total_citations = total_citations | plus: paper[1].citations %}{% endfor %}
+
 <p class="citation-summary">
   Cited <strong>{{ total_citations }}</strong> times according to
   <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}">Google Scholar</a>

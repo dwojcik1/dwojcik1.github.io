@@ -16,7 +16,6 @@ The 6th [Euro-Mediterranean Conference for Environmental Integration](https://20
   <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/EMCEI24_1.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
 </swiper-container>
 
-
 ### My contribution
 
 <u>Talk (Track 7: Smart technologies for environmentally friendly energy production):</u> _Exploring Solar Wind Turbulence: MMS Mission Comparative Data Analysis_

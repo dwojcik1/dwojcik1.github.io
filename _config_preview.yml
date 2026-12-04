@@ -5,7 +5,6 @@ keep_files:
   - .nojekyll
   - assets/js
 
-
 # Hide the theme's Sass deprecation warnings in the local build output.
 sass:
   quiet_deps: true

@@ -212,6 +212,7 @@ article p {
   margin-bottom: 1.1rem;
 }
 
+.research-directions ul > li,
 ul.research-directions > li {
   margin-bottom: 0.9rem;
 }
@@ -352,7 +353,12 @@ body {
   font-optical-sizing: auto;
 }
 
-h1, h2, h3, h4, h5, h6,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
 .post-title,
 .page-title,
 .navbar,
@@ -400,4 +406,28 @@ h2.selected-pubs-title {
   font-size: 0.95rem;
   color: var(--global-text-color-light);
   margin-bottom: 1.5rem;
+}
+
+// ---------- Footer: a plain copyright line at the very end of each page (no bar) ----------
+footer.sticky-bottom {
+  border-top: none;
+  background: transparent;
+  margin-top: 3rem !important;
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+  font-family: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.8rem;
+  color: var(--global-text-color-light);
+}
+
+// ---------- Home page contact block ----------
+.contact-block p {
+  margin-bottom: 0.6rem;
+}
+
+// Bold text in the serif body uses the loaded 600 weight (the theme sets 500, which looks regular)
+article strong,
+article b,
+.post strong {
+  font-weight: 600;
 }

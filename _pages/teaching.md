@@ -15,6 +15,22 @@ A short overview of recent results, each with figures from the paper it comes fr
 
 {% include research_highlights.liquid %}
 
+## Where this research is going
+
+The common question behind my work is where turbulent energy is finally dissipated in collisionless space plasmas and how it energizes particles. Over the next few years I plan to answer it by combining missions that measure different regions of the heliosphere, at different distances from the Sun and at different spacecraft separations.
+
+<div class="research-directions" markdown="1">
+
+- **From electric field jumps to energetic particles.** The jumps we found in the electric field cascade should leave a mark on the particles. I will compare them with ion and electron distributions measured by MMS, to test whether these sudden events produce the nonthermal (kappa-like) tails observed in space plasmas.
+- **One cascade, many regions.** With THEMIS and GOES in the magnetotail and at geosynchronous orbit, Cluster at larger spacecraft separations, and Parker Solar Probe close to the Sun, I will follow how the cascade and its dissipation change with plasma conditions and with distance from the Sun.
+- **Machine learning across many years of data.** Automatic classification of plasma regions and events will make it possible to apply the same analysis to thousands of intervals instead of a few dozen, and to find where the cascade departs from universal behavior.
+- **Ready for the next multi-point missions.** The multi-spacecraft method we developed for MMS is designed for constellations such as NASA's [HelioSwarm](https://science.nasa.gov/mission/helioswarm/) and ESA's proposed [Plasma Observatory](https://plasma-observatory.inaf.it), which will measure turbulence at many points and scales at once.
+- **Large-scale structure of the Universe.** With Prof. Wiesław M. Macek, I will extend the multifractal analysis of galaxy clustering to future releases of large redshift surveys.
+
+</div>
+
+This work is the core of my NASA Goddard project, _Universality and complexity in space turbulence: a multi-mission, multi-scale stochastic and machine learning approach_. If you are interested in working on any of these questions, please get in touch.
+
 ---
 
 ## Teaching

@@ -47,13 +47,16 @@ I use spacecraft measurements to follow the turbulent cascade from fluid (magnet
 
 **Current research directions**
 
-{: .research-directions}
+<div class="research-directions" markdown="1">
+
 - **Kinetic-scale turbulence seen by four spacecraft.** Using all four MMS probes at once, I reconstruct the cascade in the magnetosheath in three dimensions. This shows how strongly the spacecraft "feel" the same turbulence, that energy transfer is much stronger perpendicular to the magnetic field, and that the cascade becomes memoryless only below the ion scale.
 - **Universal turbulence or local physics?** I compare turbulence in ten regions of the magnetosphere, from the bow shock and magnetosheath to the plasma sheet and reconnection jets. The cascade behaves in the same way almost everywhere, but the scaling breaks down in **day-side reconnection jets**, where intense, localized energy conversion takes over.
 - **Electric-field cascade and intermittent jumps.** The electric field is what actually accelerates and heats particles. I study how electric-field fluctuations cascade to kinetic scales and how much of the energy transfer happens through sudden jumps linked to thin current sheets and reconnection sites.
 - **Magnetic reconnection and electron diffusion regions.** Together with students at CBK PAN, I search MMS data for reconnection events and electron diffusion regions (EDRs), and compare them with simulations of a dipole magnetic field.
 - **Multi-mission view of the heliosphere.** I am combining MMS with THEMIS, GOES, Cluster and Parker Solar Probe data to see how turbulence differs across the magnetosphere and changes with distance from the Sun, and I am adding machine-learning methods to classify plasma regions and events at scale.
 - **From space plasmas to galaxies.** With Prof. Wiesław M. Macek, I study the clustering of galaxies in large redshift surveys and the transition from multifractality to homogeneity in the galaxy distribution, and compare this with the scaling of turbulence in the heliosphere.
+
+</div>
 
 My results have been published in [The Astrophysical Journal](https://iopscience.iop.org/journal/0004-637X), [The Astrophysical Journal Supplement Series](https://iopscience.iop.org/journal/0067-0049), [Journal of Geophysical Research: Space Physics](https://agupubs.onlinelibrary.wiley.com/journal/21699402), [Physical Review E](https://journals.aps.org/pre/), [Monthly Notices of the Royal Astronomical Society](https://academic.oup.com/mnras), and [Scientific Reports](https://www.nature.com/srep/). I regularly present at the [EGU](https://www.egu.eu) and [AGU](https://www.agu.org) meetings and at [COSPAR](https://cosparhq.cnes.fr), and gave an invited talk at the [Cluster - Plasma Observatory](https://plasma-observatory.inaf.it/cluster-plasma-observatory-workshop/) workshop in Paris (2025).
 
@@ -63,7 +66,7 @@ A short overview of recent results, with figures from the papers, is on the [Res
 
 ## Funding and collaboration
 
-I am actively seeking grant funding to extend this research, for example from [NSF](https://www.nsf.gov), [NASA](https://science.nasa.gov/researchers/sara/grant-solicitations/), [ESA](https://www.esa.int) and [NCN](https://www.ncn.gov.pl/en). I am also open to collaboration with like-minded researchers, PhD candidates and students working on space plasma turbulence, magnetic reconnection or large-scale structure. If you would like to work together, please get in touch using the links at the bottom of this page.
+I am actively seeking grant funding to extend this research, for example from [NSF](https://www.nsf.gov), [NASA](https://science.nasa.gov/researchers/sara/grant-solicitations/), [ESA](https://www.esa.int) and [NCN](https://www.ncn.gov.pl/en). I am also open to collaboration with like-minded researchers, PhD candidates and students working on space plasma turbulence, magnetic reconnection or large-scale structure. If you would like to work together, please get in touch (see [Contact](#contact) below).
 
 ---
 
@@ -88,3 +91,19 @@ I'm building a web application that lets researchers explore MMS data in the bro
 </div>
 
 > **Note:** The app is hosted on Streamlit Community Cloud and may go to sleep when unused. If so, click _"Yes, get this app back up!"_; it will be ready within a minute.
+
+---
+
+## Contact
+
+<div class="contact-block" markdown="1">
+
+**Email:** [dwojcik@cbk.waw.pl](mailto:dwojcik@cbk.waw.pl) (CBK PAN), [dariusz.a.wojcik@nasa.gov](mailto:dariusz.a.wojcik@nasa.gov) (NASA Goddard)
+
+**NASA Goddard Space Flight Center**, Heliophysics Science Division, Code 670, 8800 Greenbelt Road, Greenbelt, MD 20771, USA
+
+**Space Research Centre, Polish Academy of Sciences**, Bartycka 18A, 00-716 Warsaw, Poland
+
+You can also find me on [ORCID](https://orcid.org/0000-0002-2658-6068), [Google Scholar](https://scholar.google.com/citations?user=HdrTzmAAAAAJ) and [ResearchGate](https://www.researchgate.net/profile/Dariusz-Wojcik-8/).
+
+</div>

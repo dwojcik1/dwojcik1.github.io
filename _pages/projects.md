@@ -10,6 +10,7 @@ horizontal: false
 ---
 
 <!-- pages/projects.md : conferences grouped in tabs by year; the current year opens by default -->
+
 {% assign years = page.display_categories %}
 {% assign default_year = "2026" %}
 
