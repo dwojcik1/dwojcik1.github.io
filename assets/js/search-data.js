@@ -11,464 +11,123 @@ ninja.data = [{
     },
   },{id: "nav-publications",
           title: "Publications",
-          description: "Collection of my publications, conference papers, and my M.Sc. theses (at the bottom of the page). You can browse abstracts and read the full papers via interactive buttons under each entry. Feel free to Download any material, if you find it valuable, but please remember to cite each work (e.g., using BIB button). If you have any questions or wish to discuss further, I’d be happy to hear from you!",
+          description: "My peer-reviewed papers (including those in review), other publications, conference contributions (abstracts, posters and talks), and theses. Use the buttons under each entry to read the abstract, open the paper, download the PDF, or copy the BibTeX citation. If you use any of this work, please cite it. I&#39;m always happy to discuss it!",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
           },
         },{id: "nav-conferences-amp-projects",
           title: "Conferences &amp; Projects",
-          description: "Here you can find an expanding collection of my resources, works, and general information, as well as regular photos from various international conferences that I&#39;ve attended and presented my work. You&#39;re welcome to download any materials that interest you, but I kindly ask that you provide proper citation if you make use of them in your own work. If you have any questions or would like to discuss anything further, don’t hesitate to reach out!",
+          description: "International conferences and workshops where I have presented my work, with abstracts, posters and slides. You&#39;re welcome to download any materials that interest you, but please cite them if you use them in your own work. If you have any questions, don&#39;t hesitate to reach out!",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{id: "nav-cv",
-          title: "CV",
-          description: "My Curriculum Vitae. Download a PDF version (click the blue PDF button).",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/cv/";
-          },
-        },{id: "nav-teaching",
-          title: "Teaching",
-          description: "Here you’ll find materials from the courses and lectures I have given. If you have any questions or would like to explore any of the topics further, don’t hesitate to reach out!",
+        },{id: "nav-research-and-teaching",
+          title: "Research and Teaching",
+          description: "Recent research results, student supervision, and outreach. If you are a student interested in space plasma physics and spacecraft data, don&#39;t hesitate to reach out!",
           section: "Navigation",
           handler: () => {
             window.location.href = "/teaching/";
           },
-        },{id: "post-a-post-with-plotly-js",
-        
-          title: "a post with plotly.js",
-        
-        description: "this is what included plotly.js code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2025/plotly/";
-          
-        },
-      },{id: "post-a-post-with-image-galleries",
-        
-          title: "a post with image galleries",
-        
-        description: "this is what included image galleries could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2024/photo-gallery/";
-          
-        },
-      },{id: "post-a-post-with-tabs",
-        
-          title: "a post with tabs",
-        
-        description: "this is what included tabs in a post could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2024/tabs/";
-          
-        },
-      },{id: "post-a-post-with-typograms",
-        
-          title: "a post with typograms",
-        
-        description: "this is what included typograms code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2024/typograms/";
-          
-        },
-      },{id: "post-a-post-that-can-be-cited",
-        
-          title: "a post that can be cited",
-        
-        description: "this is what a post that can be cited looks like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2024/post-citation/";
-          
-        },
-      },{id: "post-a-post-with-pseudo-code",
-        
-          title: "a post with pseudo code",
-        
-        description: "this is what included pseudo code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2024/pseudocode/";
-          
-        },
-      },{id: "post-a-post-with-code-diff",
-        
-          title: "a post with code diff",
-        
-        description: "this is how you can display code diffs",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2024/code-diff/";
-          
-        },
-      },{id: "post-a-post-with-advanced-image-components",
-        
-          title: "a post with advanced image components",
-        
-        description: "this is what advanced image components could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2024/advanced-images/";
-          
-        },
-      },{id: "post-a-post-with-vega-lite",
-        
-          title: "a post with vega lite",
-        
-        description: "this is what included vega lite code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2024/vega-lite/";
-          
-        },
-      },{id: "post-a-post-with-geojson",
-        
-          title: "a post with geojson",
-        
-        description: "this is what included geojson code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2024/geojson-map/";
-          
-        },
-      },{id: "post-a-post-with-echarts",
-        
-          title: "a post with echarts",
-        
-        description: "this is what included echarts code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2024/echarts/";
-          
-        },
-      },{id: "post-a-post-with-chart-js",
-        
-          title: "a post with chart.js",
-        
-        description: "this is what included chart.js code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2024/chartjs/";
-          
-        },
-      },{id: "post-a-post-with-tikzjax",
-        
-          title: "a post with TikZJax",
-        
-        description: "this is what included TikZ code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2023/tikzjax/";
-          
-        },
-      },{id: "post-a-post-with-bibliography",
-        
-          title: "a post with bibliography",
-        
-        description: "an example of a blog post with bibliography",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2023/post-bibliography/";
-          
-        },
-      },{id: "post-a-post-with-jupyter-notebook",
-        
-          title: "a post with jupyter notebook",
-        
-        description: "an example of a blog post with jupyter notebook",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2023/jupyter-notebook/";
-          
-        },
-      },{id: "post-a-post-with-custom-blockquotes",
-        
-          title: "a post with custom blockquotes",
-        
-        description: "an example of a blog post with custom blockquotes",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2023/custom-blockquotes/";
-          
-        },
-      },{id: "post-a-post-with-table-of-contents-on-a-sidebar",
-        
-          title: "a post with table of contents on a sidebar",
-        
-        description: "an example of a blog post with table of contents on a sidebar",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2023/sidebar-table-of-contents/";
-          
-        },
-      },{id: "post-a-post-with-audios",
-        
-          title: "a post with audios",
-        
-        description: "this is what included audios could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2023/audios/";
-          
-        },
-      },{id: "post-a-post-with-videos",
-        
-          title: "a post with videos",
-        
-        description: "this is what included videos could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2023/videos/";
-          
-        },
-      },{id: "post-displaying-beautiful-tables-with-bootstrap-tables",
-        
-          title: "displaying beautiful tables with Bootstrap Tables",
-        
-        description: "an example of how to use Bootstrap Tables",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2023/tables/";
-          
-        },
-      },{id: "post-a-post-with-table-of-contents",
-        
-          title: "a post with table of contents",
-        
-        description: "an example of a blog post with table of contents",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2023/table-of-contents/";
-          
-        },
-      },{id: "post-a-post-with-giscus-comments",
-        
-          title: "a post with giscus comments",
-        
-        description: "an example of a blog post with giscus comments",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2022/giscus-comments/";
-          
-        },
-      },{id: "post-a-post-with-redirect",
-        
-          title: "a post with redirect",
-        
-        description: "you can also redirect to assets like pdf",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/assets/pdf/example_pdf.pdf";
-          
-        },
-      },{id: "post-a-post-with-diagrams",
-        
-          title: "a post with diagrams",
-        
-        description: "an example of a blog post with diagrams",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2021/diagrams/";
-          
-        },
-      },{id: "post-a-distill-style-blog-post",
-        
-          title: "a distill-style blog post",
-        
-        description: "an example of a distill-style blog post and main elements",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2021/distill/";
-          
-        },
-      },{id: "post-a-post-with-twitter",
-        
-          title: "a post with twitter",
-        
-        description: "an example of a blog post with twitter",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2020/twitter/";
-          
-        },
-      },{id: "post-a-post-with-disqus-comments",
-        
-          title: "a post with disqus comments",
-        
-        description: "an example of a blog post with disqus comments",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2015/disqus-comments/";
-          
-        },
-      },{id: "post-a-post-with-math",
-        
-          title: "a post with math",
-        
-        description: "an example of a blog post with some math",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2015/math/";
-          
-        },
-      },{id: "post-a-post-with-code",
-        
-          title: "a post with code",
-        
-        description: "an example of a blog post with some code",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2015/code/";
-          
-        },
-      },{id: "post-a-post-with-images",
-        
-          title: "a post with images",
-        
-        description: "this is what included images could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2015/images/";
-          
-        },
-      },{id: "post-a-post-with-formatting-and-links",
-        
-          title: "a post with formatting and links",
-        
-        description: "march &amp; april, looking forward to summer",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2015/formatting-and-links/";
-          
-        },
-      },{id: "news-a-simple-inline-announcement",
-          title: 'A simple inline announcement.',
+        },{id: "nav-cv",
+          title: "CV",
+          description: "My curriculum vitae (updated December 2026). Click the PDF icon on the right to download the full CV.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
+          },
+        },{id: "news-defended-my-ph-d-thesis-analysis-of-markov-processes-in-space-environment-at-cbk-pan-with-honors-cum-laude-and-published-searching-for-universality-of-turbulence-in-the-earth-s-magnetosphere-in-jgr-space-physics",
+          title: 'Defended my Ph.D. thesis Analysis of Markov Processes in Space Environment at CBK...',
           description: "",
-          section: "News",},{id: "news-a-long-announcement-with-details",
-          title: 'A long announcement with details',
+          section: "News",},{id: "news-invited-talk-at-the-cluster-plasma-observatory-workshop-in-paris-on-the-universality-of-turbulence-in-earth-s-magnetosphere",
+          title: 'Invited talk at the Cluster - Plasma Observatory Workshop in Paris on the...',
           description: "",
-          section: "News",handler: () => {
-              window.location.href = "/news/announcement_2/";
-            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
-          title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
+          section: "News",},{id: "news-new-paper-with-prof-w-m-macek-in-scientific-reports-fractal-nature-of-galaxy-clustering-in-the-updated-cfa-redshift-catalog",
+          title: 'New paper with Prof. W. M. Macek in Scientific Reports: Fractal Nature of...',
           description: "",
-          section: "News",},{id: "projects-project-1",
-          title: 'project 1',
-          description: "with background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/1_project/";
-            },},{id: "projects-project-2",
-          title: 'project 2',
-          description: "a project with a background image and giscus comments",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/2_project/";
-            },},{id: "projects-project-3-with-very-long-name",
-          title: 'project 3 with very long name',
-          description: "a project that redirects to another website",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/3_project/";
-            },},{id: "projects-project-4",
-          title: 'project 4',
-          description: "another without an image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/4_project/";
-            },},{id: "projects-project-5",
-          title: 'project 5',
-          description: "a project with a background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/5_project/";
-            },},{id: "projects-project-6",
-          title: 'project 6',
-          description: "a project with no image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/6_project/";
-            },},{id: "projects-project-7",
-          title: 'project 7',
-          description: "with background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/7_project/";
-            },},{id: "projects-project-8",
-          title: 'project 8',
-          description: "an other project with a background image and giscus comments",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/8_project/";
-            },},{id: "projects-project-9",
-          title: 'project 9',
-          description: "another project with an image 🎉",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/9_project/";
-            },},{id: "projects-agu-chapman-conference-2023",
+          section: "News",},{id: "news-co-authored-the-community-paper-open-science-for-missions-and-observatories-in-f1000research-led-by-r-ringuette",
+          title: 'Co-authored the community paper Open Science for Missions and Observatories in F1000Research, led...',
+          description: "",
+          section: "News",},{id: "news-started-as-a-research-assistant-with-the-universities-space-research-association-at-nasa-goddard-space-flight-center-joining-the-group-of-dr-david-g-sibeck",
+          title: 'Started as a Research Assistant with the Universities Space Research Association at NASA...',
+          description: "",
+          section: "News",},{id: "news-presented-the-poster-transition-from-multifractality-to-homogeneity-in-the-galaxy-distribution-at-the-iau-ecrwg-conference-2026",
+          title: 'Presented the poster Transition from Multifractality to Homogeneity in the Galaxy Distribution at...',
+          description: "",
+          section: "News",},{id: "news-our-four-spacecraft-mms-study-of-kinetic-scale-turbulence-in-the-magnetosheath-has-been-accepted-in-the-astrophysical-journal-supplement-series-doi-active-soon",
+          title: 'Our four-spacecraft MMS study of kinetic-scale turbulence in the magnetosheath has been accepted...',
+          description: "",
+          section: "News",},{id: "projects-agu-chapman-conference-2023",
           title: 'AGU Chapman Conference 2023',
-          description: "American Geophysical Union (AGU) is a global community supporting more than half a million advocates and professionals in the Earth and space sciences.",
+          description: "AGU Chapman Conference on Alfvén Waves in Space Plasmas, Berlin, Germany, 28 May - 2 June 2023.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/AGU2023/";
             },},{id: "projects-agu-annual-meeting-2024",
           title: 'AGU Annual Meeting 2024',
-          description: "American Geophysical Union (AGU) is a global community supporting more than half a million advocates and professionals in the Earth and space sciences.",
+          description: "American Geophysical Union Annual Meeting, Washington, D.C., USA, 9-13 December 2024.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/AGU2024/";
+            },},{id: "projects-agu-annual-meeting-2025",
+          title: 'AGU Annual Meeting 2025',
+          description: "American Geophysical Union Annual Meeting, New Orleans, LA, USA, 15-19 December 2025.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/AGU2025/";
             },},{id: "projects-chaos-2023",
           title: 'CHAOS 2023',
-          description: "The 16th International Conference on Chaotic Modeling and Simulation, CHAOS 2023, Heraklion, Crete, Greece.",
+          description: "16th Chaotic Modeling and Simulation International Conference, Heraklion, Crete, Greece, June 2023.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/CHAOS2023/";
+            },},{id: "projects-cospar-2026",
+          title: 'COSPAR 2026',
+          description: "46th COSPAR Scientific Assembly, Florence, Italy, 1-9 August 2026.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/COSPAR2026/";
+            },},{id: "projects-cluster-plasma-observatory-2025",
+          title: 'Cluster - Plasma Observatory 2025',
+          description: "Joint Cluster - Plasma Observatory Workshop, Paris, France, 20-24 October 2025 (invited talk).",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/ClusterPO2025/";
             },},{id: "projects-egu-general-assembly-2023",
           title: 'EGU General Assembly 2023',
-          description: "European Geosciences Union (EGU) is Europe’s premier geosciences union, to pursuit excellence in the Earth, planetary, and space sciences for the benefit of humanity, worldwide.",
+          description: "European Geosciences Union General Assembly, Vienna, Austria, 23-28 April 2023.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/EGU2023/";
             },},{id: "projects-egu-general-assembly-2024",
           title: 'EGU General Assembly 2024',
-          description: "European Geosciences Union (EGU) is Europe’s premier geosciences union, to pursuit excellence in the Earth, planetary, and space sciences for the benefit of humanity, worldwide.",
+          description: "European Geosciences Union General Assembly, Vienna, Austria, 14-19 April 2024.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/EGU2024/";
+            },},{id: "projects-egu-general-assembly-2025",
+          title: 'EGU General Assembly 2025',
+          description: "European Geosciences Union General Assembly, Vienna, Austria, 27 April - 2 May 2025.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/EGU2025/";
+            },},{id: "projects-egu-general-assembly-2026",
+          title: 'EGU General Assembly 2026',
+          description: "European Geosciences Union General Assembly, Vienna, Austria, 3-8 May 2026.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/EGU2026/";
             },},{id: "projects-emcei-2024",
           title: 'EMCEI 2024',
-          description: "Euro-Mediterranean Conference for Environmental Integration (EMCEI) 2024, Marrakesh, Morocco.",
+          description: "6th Euro-Mediterranean Conference for Environmental Integration, Marrakesh, Morocco, May 2024.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/EMCEI2024/";
+            },},{id: "projects-iau-ecrwg-conference-2026",
+          title: 'IAU ECRWG Conference 2026',
+          description: "IAU Early Career Researchers Working Group Conference: Synergies between Observational and Theoretical Astronomy, Rome, Italy, 17-19 November 2026.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/IAU2026/";
             },},{id: "projects-sigmaphi-2023",
           title: 'SigmaPhi 2023',
-          description: "Sigma Phi international conference organized in three main areas of Statistical Physics to cover all the selected topics.",
+          description: "International Conference on Statistical Physics SigmaPhi 2023, Chania, Crete, Greece, 10-14 July 2023.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/SigmaPhi2023/";
+            },},{id: "projects-themis-artemis-swt-fall-2026",
+          title: 'THEMIS/ARTEMIS SWT Fall 2026',
+          description: "THEMIS/ARTEMIS Science Working Team Meeting, San Francisco, CA, USA, 12 December 2026.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/THEMIS2026/";
             },},{
         id: 'social-cv',
         title: 'CV',
