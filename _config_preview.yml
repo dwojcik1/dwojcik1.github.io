@@ -1,0 +1,12 @@
+# Local preview overrides (used by bin/preview.sh only; ignored on GitHub)
+# Scripts are kept between rebuilds; bin/preview.sh runs the JS minifier on macOS JavaScriptCore.
+keep_files:
+  - CNAME
+  - .nojekyll
+  - assets/js
+
+
+# Hide the theme's Sass deprecation warnings in the local build output.
+sass:
+  quiet_deps: true
+  silence_deprecations: [import, global-builtin]

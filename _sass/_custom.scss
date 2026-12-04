@@ -1,0 +1,403 @@
+/*******************************************************************************
+ * Site-specific styles for dwojcik1.github.io (loaded last in main.scss)
+ ******************************************************************************/
+
+// ---------- Profile / affiliation block on the home page ----------
+.profile .more-info {
+  font-family: inherit;
+  font-size: 0.85rem;
+  line-height: 1.35;
+  color: var(--global-text-color-light);
+
+  p {
+    display: block;
+    margin: 0;
+  }
+
+  p.affil-name {
+    margin-top: 0.75rem;
+    font-weight: 600;
+    color: var(--global-text-color);
+  }
+
+  p.affil-name:first-child {
+    margin-top: 0.25rem;
+  }
+}
+
+// Subtitle under the name: wrap nicely on small screens
+.post-header .desc {
+  line-height: 1.6;
+}
+
+// ---------- Author lists: own name is a link but stays emphasized ----------
+.publications .author a.self-author {
+  em {
+    font-weight: 600;
+  }
+}
+
+// ---------- Publications page section headings ----------
+.publications h2.bibliography-section {
+  margin-top: 2.5rem;
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.25rem;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: var(--global-theme-color);
+}
+
+.publications h2.bibliography-section:first-of-type {
+  margin-top: 1rem;
+}
+
+// ---------- Conferences: year tabs and uniform cards ----------
+.year-tabs {
+  border-bottom: 1px solid var(--global-divider-color);
+  flex-wrap: wrap;
+
+  .nav-link {
+    color: var(--global-text-color-light);
+    border: 1px solid transparent;
+    font-weight: 500;
+    padding: 0.5rem 1.1rem;
+
+    &:hover {
+      color: var(--global-theme-color);
+      border-color: transparent;
+    }
+
+    &.active {
+      color: var(--global-theme-color);
+      background-color: var(--global-bg-color);
+      border-color: var(--global-divider-color) var(--global-divider-color) var(--global-bg-color);
+    }
+  }
+}
+
+.projects {
+  .card {
+    background-color: var(--global-card-bg-color);
+    overflow: hidden;
+
+    img.card-img-top,
+    .card-img-top img,
+    picture img {
+      width: 100%;
+      aspect-ratio: 2 / 1;
+      object-fit: cover;
+    }
+
+    .card-title {
+      font-size: 1.15rem;
+    }
+
+    .card-text {
+      font-size: 0.9rem;
+    }
+  }
+
+  .empty-year {
+    padding: 2rem 0;
+    text-align: center;
+  }
+}
+
+// ---------- Responsive tweaks ----------
+
+// Phones: stack the profile picture above the text and keep it a sensible size
+@media (max-width: 575.98px) {
+  .profile.float-right,
+  .profile.float-left {
+    float: none !important;
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto 1.5rem auto;
+    text-align: center;
+  }
+
+  .post-title {
+    font-size: 2rem;
+  }
+
+  .year-tabs .nav-link {
+    padding: 0.4rem 0.7rem;
+  }
+
+  // Long DOIs and URLs must not overflow the screen
+  .publications,
+  .post,
+  article {
+    overflow-wrap: anywhere;
+  }
+}
+
+// Large desktop monitors
+@media (min-width: 1600px) {
+  .container {
+    max-width: 1280px;
+  }
+}
+
+// Big screens and TVs (e.g. 4K): enlarge text so it stays readable from a distance
+@media (min-width: 2200px) {
+  html {
+    font-size: 20px;
+  }
+
+  .container {
+    max-width: 1440px;
+  }
+}
+
+@media (min-width: 3200px) {
+  html {
+    font-size: 26px;
+  }
+
+  .container {
+    max-width: 1900px;
+  }
+}
+
+// ---------- Home page: divider lines must stop at the photo/address column ----------
+// hr gets its own block formatting context, so it no longer runs underneath the floated profile.
+.post article .clearfix > hr {
+  overflow: hidden;
+}
+
+@media (min-width: 576px) {
+  .post article .profile.float-right {
+    margin-left: 2rem;
+    margin-bottom: 1rem;
+  }
+}
+
+// ---------- Links: italic or bold text inside a link stays in the link color ----------
+// (the theme colors every em/strong with the body text color, which hid links such as thesis titles)
+a:not(.self-author) em,
+a:not(.self-author) strong,
+a:not(.self-author) b,
+a:not(.self-author) i:not([class*="fa"]) {
+  color: inherit;
+}
+
+// ---------- More breathing room on content pages ----------
+.post article,
+.post-content,
+article {
+  line-height: 1.7;
+}
+
+.post article hr,
+article hr {
+  margin-top: 2.75rem;
+  margin-bottom: 2.75rem;
+}
+
+.post article h2,
+article h2 {
+  margin-top: 0.5rem;
+  margin-bottom: 1.1rem;
+}
+
+.post article h3,
+article h3 {
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.post article p,
+article p {
+  margin-bottom: 1.1rem;
+}
+
+ul.research-directions > li {
+  margin-bottom: 0.9rem;
+}
+
+// ---------- Research highlights cards ----------
+.research-highlights {
+  margin-top: 1rem;
+
+  .hl-card {
+    background-color: var(--global-card-bg-color);
+    border: 1px solid var(--global-divider-color);
+    overflow: hidden;
+
+    figure {
+      margin: 0;
+      background: #fff;
+      border-bottom: 1px solid var(--global-divider-color);
+    }
+
+    img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: contain;
+      background: #fff;
+      padding: 0.4rem;
+      cursor: zoom-in;
+    }
+
+    .card-body {
+      padding: 1.1rem 1.25rem 1rem;
+    }
+
+    .card-title {
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin-top: 0;
+      margin-bottom: 0.6rem;
+    }
+
+    .card-text {
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    .hl-ref {
+      font-size: 0.85rem;
+      color: var(--global-text-color-light);
+      margin-bottom: 0;
+    }
+  }
+}
+
+// ---------- Small link buttons (MMS Turbulence Lab etc.) ----------
+.link-buttons {
+  margin: 0.5rem 0 1.25rem;
+
+  a.btn {
+    color: var(--global-theme-color);
+    border: 1px solid var(--global-theme-color);
+    border-radius: 0.25rem;
+    padding: 0.25rem 0.9rem;
+    margin: 0 0.4rem 0.4rem 0;
+    font-size: 0.85rem;
+
+    &:hover {
+      color: #fff;
+      background-color: var(--global-theme-color);
+    }
+  }
+}
+
+// ---------- Teaching page ----------
+.teaching-page {
+  .teach-block {
+    border-left: 3px solid var(--global-theme-color);
+    padding: 0.25rem 0 0.25rem 1.25rem;
+    margin-bottom: 2rem;
+  }
+
+  .teach-meta {
+    color: var(--global-text-color-light);
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+  }
+
+  ul > li {
+    margin-bottom: 0.85rem;
+  }
+
+  ul.outreach-list {
+    list-style: none;
+    padding-left: 0;
+
+    > li {
+      margin-bottom: 1.1rem;
+      padding-bottom: 1.1rem;
+      border-bottom: 1px solid var(--global-divider-color);
+
+      &:last-child {
+        border-bottom: none;
+      }
+    }
+
+    a {
+      font-weight: 500;
+    }
+
+    .source {
+      display: block;
+      font-size: 0.9rem;
+      color: var(--global-text-color-light);
+    }
+  }
+}
+
+// IAU profile link among the social icons (no icon font has an IAU logo)
+.iau-icon {
+  display: inline-block;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 0.55em;
+  letter-spacing: 0.02em;
+  line-height: 1;
+  padding: 0.35em 0.3em;
+  border: 0.14em solid currentColor;
+  border-radius: 0.3em;
+  vertical-align: middle;
+  color: inherit;
+}
+
+// ---------- Typography: serif body text, sans-serif headings and interface ----------
+$serif-body: "Source Serif 4", Georgia, "Times New Roman", serif;
+$sans-head: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+
+body {
+  font-family: $serif-body;
+  font-size: 1.05rem;
+  font-optical-sizing: auto;
+}
+
+h1, h2, h3, h4, h5, h6,
+.post-title,
+.page-title,
+.navbar,
+.btn,
+.badge,
+.abbr,
+.nav-link,
+.card-title,
+.year-tabs,
+.post-header .desc,
+.profile .more-info,
+.citation-summary,
+.hl-ref,
+footer {
+  font-family: $sans-head;
+}
+
+h2 {
+  font-weight: 600;
+  letter-spacing: -0.005em;
+}
+
+.post-title {
+  font-weight: 600;
+}
+
+// Publication lists read better slightly smaller than the body text
+.publications {
+  font-size: 0.98rem;
+}
+
+// ---------- Home page: Selected Publications set apart from the text above ----------
+.post article hr.section-divider {
+  margin-top: 3rem;
+  margin-bottom: 2.25rem;
+  clear: both;
+}
+
+h2.selected-pubs-title {
+  margin-bottom: 1.25rem;
+}
+
+// ---------- Publications page: citation summary ----------
+.citation-summary {
+  font-size: 0.95rem;
+  color: var(--global-text-color-light);
+  margin-bottom: 1.5rem;
+}

@@ -1,25 +1,22 @@
 ---
 layout: page
 title: CHAOS 2023
-description: The 16th International Conference on Chaotic Modeling and Simulation, CHAOS 2023, Heraklion, Crete, Greece.
+description: "16th Chaotic Modeling and Simulation International Conference, Heraklion, Crete, Greece, June 2023."
 img: assets/img/CHAOS23.png
 importance: 3
-category: Minor conferences
-related_publications: false
-images:
-  compare: true
-  slider: true
+category: "2023"
+related_publications: true
 ---
 
-The [16th International Conference on Chaotic Modeling and Simulation](http://www.cmsim.org/chaos2023.html) CHAOS 2023 is an international conference on non-linear analysis and modeling including theory and applications.
-The study of nonlinear and dynamical systems has emerged as a major area of interdisciplinary research and found very interesting applications. This conference is intended to provide a widely selected forum among Scientists and Engineers to exchange ideas, methods, and techniques in the field of Nonlinear Dynamics, Chaos, Fractals and their applications in General Science and in Engineering Sciences.
-
----
+The [16th Chaotic Modeling and Simulation International Conference (CHAOS 2023)](http://www.cmsim.org/chaos2023.html) is an international forum on nonlinear dynamics, chaos and fractals and their applications across the natural sciences and engineering, held in person in Heraklion and online.
 
 
-<u>Presentation title:</u> Fokker-Planck Statistical Analysis of Turbulence on Kinetic Scales.
+### My contribution
 
-First author: [Prof. Wieslaw M. Macek](http://users.cbk.waw.pl/~macek/)
+<u>Talk:</u> _Fokker-Planck Statistical Analysis of Turbulence on Kinetic Scales_
 
+W. M. Macek (presenter) and **D. A. Wójcik**. The talk showed how a simple statistical equation, built directly from MMS measurements, reproduces how magnetic fluctuations in the magnetosheath change from one scale to the next down to kinetic scales.
 
----
+[Download the slides (PDF)](/assets/pdf/CHAOS23_slides.pdf)
+
+See the conference contribution {% cite CHAOS23 %}.

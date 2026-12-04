@@ -2,20 +2,20 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: Dariusz Wójcik # the website title (if blank, full name will be used instead)
+title: Dariusz A. Wójcik # the website title (if blank, full name will be used instead)
 first_name: Dariusz
-middle_name: Andrzej
+middle_name: A.
 last_name: Wójcik
 email: dwojcik@cbk.waw.pl
 contact_note: >
   e-mail is the best way to reach me!
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Welcome to my website!   Dariusz Andrzej Wójcik
+  Dariusz A. Wójcik, PhD - Space Plasma Physicist, Research Assistant with the Universities Space Research Association at NASA Goddard Space Flight Center, and Research Fellow at the Space Research Centre PAS, studying turbulence, kinetic-scale dissipation and magnetic reconnection with NASA's MMS mission.
 footer_text: >
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: Mathematics, Space Physics, Statistics, Data Analysis, Astrophysics # add your own keywords or leave empty
+keywords: Space Physics, Space Plasma, Turbulence, Magnetic Reconnection, Magnetosphere, Solar Wind, MMS, Heliophysics, Astrophysics, NASA Goddard # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
+icon: favicon.png # the favicon (alternatively, provide image name in /assets/img/)
 
 url: https://dwojcik1.github.io # the base hostname & protocol for your site
 baseurl:  # the subpath of your site, e.g. /blog/. Leave blank for root
@@ -49,7 +49,7 @@ navbar_fixed: true
 footer_fixed: true
 search_enabled: true
 socials_in_search: true
-posts_in_search: true
+posts_in_search: false
 bib_search: true
 
 # Dimensions
@@ -62,9 +62,9 @@ max_width: 1080px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
-serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
+serve_schema_org: true # Include Schema.org in the HTML head
+og_image: https://dwojcik1.github.io/assets/img/social_preview.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -139,8 +139,6 @@ newsletter:
 # -----------------------------------------------------------------------------
 
 collections:
-  books:
-    output: true
   news:
     defaults:
       layout: post
@@ -248,19 +246,17 @@ jekyll-archives:
       year: "/blog/:year/"
       tags: "/blog/:type/:name/"
       categories: "/blog/:type/:name/"
-  books:
-    enabled: [year, tags, categories] # enables year, tag and category archives (remove if you need to disable one of them).
 
-display_tags: ["formatting", "images", "links", "math", "code", "blockquotes"] # these tags will be displayed on the front page of your blog
-display_categories: ["external-services"] # these categories will be displayed on the front page of your blog
+display_tags: [] # these tags will be displayed on the front page of your blog
+display_categories: [] # these categories will be displayed on the front page of your blog
 
 # -----------------------------------------------------------------------------
 # Jekyll Scholar
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Wojcik]
-  first_name: [Dariusz, A.]
+  last_name: [Wójcik, Wojcik]
+  first_name: [Dariusz A., Dariusz, D. A., D.]
 
   style: apa
   locale: en
@@ -305,6 +301,8 @@ filtered_bibtex_keywords:
     bibtex_show,
     blog,
     code,
+    data,
+    display_authors,
     google_scholar_id,
     html,
     inspirehep_id,
@@ -313,6 +311,7 @@ filtered_bibtex_keywords:
     preview,
     selected,
     slides,
+    status,
     supp,
     video,
     website,
@@ -350,6 +349,7 @@ imagemagick:
     - 1400
   input_directories:
     - assets/img/
+    - assets/img/highlights/
   input_formats:
     - ".jpg"
     - ".jpeg"
@@ -436,7 +436,7 @@ third_party_libraries:
     version: "5.5.0"
   google_fonts:
     url:
-      fonts: "https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap"
+      fonts: "https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&family=Source+Sans+3:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&family=Material+Icons&display=swap"
   highlightjs:
     integrity:
       css:

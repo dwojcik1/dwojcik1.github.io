@@ -57,6 +57,15 @@
       {% if site.max_author_limit and author_array_size > site.max_author_limit %}
         {% assign author_array_limit = site.max_author_limit %}
       {% endif %}
+      {% comment %} display_authors = {N}: show the first N authors, then "et al., incl." the site owner {% endcomment %}
+      {% assign show_etal_incl = false %}
+      {% if entry.display_authors %}
+        {% assign display_limit = entry.display_authors | plus: 0 %}
+        {% if display_limit < author_array_size %}
+          {% assign author_array_limit = display_limit %}
+          {% assign show_etal_incl = true %}
+        {% endif %}
+      {% endif %}
 
       {%- for author in entry.author_array limit: author_array_limit -%}
         {% assign author_is_self = false %}
@@ -85,10 +94,17 @@
           {%- if forloop.last and author_array_limit == author_array_size %}and {% endif -%}
         {% endif %}
         {%- if author_is_self -%}
-          <em>
-            {{- author.first }}
-            {{ author_last_html -}}
-          </em>
+          {%- if coauthor_url -%}
+            <a class="self-author" href="{{ coauthor_url }}"><em>
+                {{- author.first }}
+                {{ author_last_html -}}
+              </em></a>
+          {%- else -%}
+            <em>
+              {{- author.first }}
+              {{ author_last_html -}}
+            </em>
+          {%- endif -%}
         {%- else -%}
           {%- if coauthor_url -%}
             <a href="{{ coauthor_url }}">
@@ -102,6 +118,19 @@
         {%- endif -%}
       {% endfor %}
       {%- assign more_authors = author_array_size | minus: author_array_limit -%}
+      {% if show_etal_incl %}
+        {%- assign more_authors = 0 -%}
+        {%- for author in entry.author_array offset: author_array_limit -%}
+          {%- assign author_last_name = author.last | regex_replace: '[*∗†‡§¶‖&^]', '' -%}
+          {%- if site.scholar.last_name contains author_last_name and site.scholar.first_name contains author.first -%}
+            {%- assign clean_last_name = author_last_name | downcase | remove_accents -%}
+            {%- assign self_url = site.data.coauthors[clean_last_name][0].url -%}
+            , et al., incl.
+            {% if self_url %}<a class="self-author" href="{{ self_url }}"><em>{{ author.first }} {{ author.last }}</em></a>{% else %}<em>{{ author.first }} {{ author.last }}</em>{% endif %}
+            {%- break -%}
+          {%- endif -%}
+        {%- endfor -%}
+      {% endif %}
 
       {%- assign more_authors_hide = more_authors | append: ' more author' -%}
       {% if more_authors > 0 %}
@@ -151,8 +180,8 @@
     <!-- Journal/Book title and date -->
     {% assign proceedings = 'inproceedings,incollection' | split: ',' %}
     {% assign thesis = 'thesis,mastersthesis,phdthesis' | split: ',' %}
-    {% if entry.type == 'article' %}
-      {% capture entrytype %}<em>{{ entry.journal }}</em>{% endcapture %}
+    {% if entry.type == 'article' or entry.type == 'unpublished' %}
+      {% capture entrytype %}<em>{{ entry.journal }}</em>{% if entry.status %} ({{ entry.status }}){% endif %}{% endcapture %}
     {% elsif proceedings contains entry.type %}
       {% capture entrytype %}<em>In {{ entry.booktitle }}</em>{% endcapture %}
     {% elsif thesis contains entry.type %}
@@ -232,6 +261,9 @@
       {% endif %}
       {% if entry.blog %}
         <a href="{{ entry.blog }}" class="btn btn-sm z-depth-0" role="button">Blog</a>
+      {% endif %}
+      {% if entry.data %}
+        <a href="{{ entry.data }}" class="btn btn-sm z-depth-0" role="button">Data</a>
       {% endif %}
       {% if entry.code %}
         <a href="{{ entry.code }}" class="btn btn-sm z-depth-0" role="button">Code</a>

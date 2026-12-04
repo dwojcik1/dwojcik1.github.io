@@ -1,36 +1,71 @@
 {
   "basics": {
-    "name": "Dariusz Andrzej Wójcik",
-    "label": "Research Fellow (Post-doc)",
+    "name": "Dariusz A. Wójcik",
+    "title": "Research Assistant",
+    "affiliations": [
+      "NASA Goddard Space Flight Center, Greenbelt, MD, USA",
+      "Universities Space Research Association, Washington, DC, USA",
+      "Space Research Centre, Polish Academy of Sciences, Warsaw, Poland"
+    ],
+    "email": [
+      "dwojcik@cbk.waw.pl",
+      "dariusz.a.wojcik@nasa.gov"
+    ],
     "image": "",
-    "email": ["dwojcik@cbk.waw.pl"],
     "url": "https://dwojcik1.github.io",
-    "summary": "Applied Mathematician and Space Physicist with expertise in turbulence, stochastic processes, probability theory, and space data analysis. Experienced in working with the NASA Magnetospheric Multiscale (MMS) mission satellite data, statistical modeling, numerical analysis, and interdisciplinary research bridging mathematics and space physics, as well as finances and insurances. Proficient in applying advanced mathematical frameworks such as Markov processes, Fokker–Planck dynamics, and multifractal analysis to investigate energy transfer mechanisms in space plasma turbulence across kinetic scales. Author of various peer-reviewed publications in leading physical and astrophysical journals.",
+    "summary": "Applied mathematician and space plasma physicist. I study turbulence in the solar wind and Earth's magnetosphere: how energy cascades from fluid to ion and electron kinetic scales, where the cascade is universal and where local processes such as shocks and magnetic reconnection take over, and how the energy is finally dissipated into plasma heating and particle acceleration. I work mainly with high-resolution, multi-spacecraft data from NASA's Magnetospheric Multiscale (MMS) mission, and also with THEMIS, GOES, Cluster and Parker Solar Probe data, using stochastic and statistical models of the cascade as tools, and I also study the large-scale clustering of galaxies. Author of peer-reviewed papers in ApJ, ApJS, JGR: Space Physics, Physical Review E, MNRAS and Scientific Reports.",
     "location": {
-      "address": "Bartycka 18a",
-      "postalCode": "00-716",
-      "city": "Warsaw",
-      "countryCode": "PL",
-      "region": "Poland"
+      "address": "NASA Goddard Space Flight Center, 8800 Greenbelt Road",
+      "postalCode": "MD 20771",
+      "city": "Greenbelt",
+      "countryCode": "US",
+      "region": "Maryland, USA"
     },
     "profiles": [
       {
-        "network": "",
-        "username": "",
-        "url": ""
+        "network": "ORCID",
+        "username": "0000-0002-2658-6068",
+        "url": "https://orcid.org/0000-0002-2658-6068"
       }
     ]
   },
   "work": [
     {
+      "name": "NASA Goddard Space Flight Center",
+      "location": "Greenbelt, MD 20771, USA",
+      "position": "Research Assistant",
+      "url": "https://science.gsfc.nasa.gov/heliophysics/",
+      "startDate": "2026-11-01",
+      "endDate": "present",
+      "summary": "Heliophysics Science Division, Code 670. Sponsors: Dr. David G. Sibeck and Dr. John C. Dorelli.",
+      "highlights": [
+        "Task: Universality and complexity in space turbulence: a multi-mission, multi-scale stochastic and machine-learning approach."
+      ]
+    },
+    {
+      "name": "Universities Space Research Association",
+      "location": "Washington, DC 20024, USA",
+      "position": "Research Assistant",
+      "url": "https://www.usra.edu",
+      "startDate": "2026-11-01",
+      "endDate": "present",
+      "summary": "",
+      "highlights": [
+        "Task: Universality and complexity in space turbulence: a multi-mission, multi-scale stochastic and machine-learning approach."
+      ]
+    },
+    {
       "name": "Space Research Centre, Polish Academy of Sciences",
       "location": "Warsaw, Poland",
-      "position": "Research Fellow",
-      "url": "https://cbkpan.pl/en/",
+      "position": "Research Fellow (Space Physics)",
+      "url": "https://cbk.waw.pl/en/",
       "startDate": "2025-09-01",
       "endDate": "present",
-      "summary": "Space Physicist",
-      "highlights": ["Analysis of cosmic plasma in the magnetosphere, heliosphere, and astrophysical applications"]
+      "summary": "Solar System Physics and Astrophysics Division",
+      "highlights": [
+        "Analysis of cosmic plasma in the magnetosphere, heliosphere, and astrophysical applications.",
+        "Co-supervision of one M.Sc. and one B.Sc. student (MMS data, reconnection and electron diffusion regions, dipole field simulations)."
+      ]
     }
   ],
   "education": [
@@ -43,7 +78,10 @@
       "startDate": "2022-03-01",
       "endDate": "2025-09-01",
       "score": "Cum Laude",
-      "courses": ["Thesis: \"Analysis of Markov Processes in Space Environment\".", "Highlights: Distinction for progress in the doctoral work and for publication achievements."]
+      "courses": [
+        "Thesis: \"Analysis of Markov Processes in Space Environment\" (supervisor: Prof. Wiesław M. Macek).",
+        "With Honors (Cum Laude). Distinction for progress in the doctoral work and for publication achievements."
+      ]
     },
     {
       "institution": "Warsaw University of Technology",
@@ -51,10 +89,14 @@
       "url": "https://ww2.mini.pw.edu.pl",
       "area": "Mathematics (Insurance & Finance)",
       "studyType": "Master of Science",
-      "startDate": "2019-10-02",
-      "endDate": "2021-12-01",
+      "startDate": "2019-10-01",
+      "endDate": "2022-01-01",
       "score": "4",
-      "courses": ["Thesis: \"Insurance Modeling in the Cyber Security Area\".", "Highlights: Rector's scholarship.", "Additional Courses: Time Series Analysis; Regression Analysis; Data Mining; Machine Learning."]
+      "courses": [
+        "Thesis: \"Cybersecurity Insurance Modeling\".",
+        "Rector's Scholarship.",
+        "Additional courses: Time Series Analysis; Regression Analysis; Data Mining; Machine Learning."
+      ]
     },
     {
       "institution": "Cardinal Stefan Wyszyński University",
@@ -63,9 +105,13 @@
       "area": "Mathematics (Economy)",
       "studyType": "Master of Science",
       "startDate": "2019-10-01",
-      "endDate": "2020-12-01",
+      "endDate": "2021-12-01",
       "score": "5",
-      "courses": ["Thesis: \"Stability Analysis of the Generalized Lorenz System\".", "Additional Courses: Dynamical Systems; Deterministic Chaos Theory."]
+      "courses": [
+        "Thesis: \"Stability Analysis of the Generalized Lorenz System\".",
+        "Rector's Scholarship.",
+        "Additional courses: Dynamical Systems; Deterministic Chaos Theory."
+      ]
     },
     {
       "institution": "Cardinal Stefan Wyszyński University",
@@ -76,60 +122,98 @@
       "startDate": "2016-10-01",
       "endDate": "2019-07-01",
       "score": "5",
-      "courses": ["Thesis: \"Mathematical Modeling of the Heartbeat\".", "Highlights: Rector's scholarship"]
+      "courses": [
+        "Thesis: \"Mathematical Modeling of the Heartbeat\". With Honors (Cum Laude).",
+        "Rector's Scholarship."
+      ]
     }
   ],
   "certificates": [
     {
-      "name": "Data Science: Machine Learning",
-      "date": "2024-06",
-      "issuer": "Harvard University",
+      "name": "Cybersecurity and Privacy Training",
+      "date": "Dec 2026",
+      "issuer": "NASA",
+      "url": "",
+      "icon": "fa-solid fa-certificate"
+    },
+    {
+      "name": "Data Science: Building Machine Learning Models",
+      "date": "2024",
+      "issuer": "Harvard University (edX)",
       "url": "https://pll.harvard.edu/course/data-science-machine-learning",
-      "icon": "fa-solid fa-location-dot"
+      "icon": "fa-solid fa-certificate"
     }
   ],
   "publications": [
     {
-      "name": "Multifractal Spectrum Observed in the Universe Distribution of Galaxies",
-      "publisher": "Chaos",
-      "releaseDate": "2026-02-18",
-      "url": "https://doi.org/10.1063/5.0289242",
-      "summary": "Fractals, General relativity, Hubble's law, Distribution of galaxies, Probability theory"
+      "name": "Continuous Magnetic and Discontinuous Electric Field Cascades in Plasma Turbulence",
+      "publisher": "Physical Review Letters (in review) - D. A. Wójcik, B. L. Giles, F. Pecora, W. M. Macek, J. L. Burch",
+      "releaseDate": "2027-01",
+      "url": "",
+      "summary": "Electric field, Kinetic-scale turbulence, Intermittency, MMS"
+    },
+    {
+      "name": "Transition from Multifractality to Homogeneity in the Distant Galaxy Distribution",
+      "publisher": "The Astrophysical Journal Letters (in review, second round) - W. M. Macek, D. A. Wójcik",
+      "releaseDate": "2027-01",
+      "url": "",
+      "summary": "Galaxy clustering, Large-scale structure, Homogeneity"
+    },
+    {
+      "name": "Stochastic Reconstruction of the Kinetic Scale Cascade in Astrophysical Plasmas: Multi-Spacecraft MMS Observations in the Earth's Magnetosheath",
+      "publisher": "The Astrophysical Journal Supplement Series - D. A. Wójcik, F. Pecora, W. M. Macek, J. L. Burch",
+      "releaseDate": "2026-09",
+      "url": "https://doi.org/10.3847/1538-4365/aec163",
+      "summary": "Space plasmas, Magnetosheath, Kinetic-scale turbulence, Multi-spacecraft analysis"
+    },
+    {
+      "name": "Open Science for Missions and Observatories: Practical Choices to Shape Your Observing Adventure",
+      "publisher": "F1000Research 15:1059 (in review) - R. Ringuette, J. Barnum, D. Brandt, et al., incl. D. A. Wójcik",
+      "releaseDate": "2026-07",
+      "url": "https://doi.org/10.12688/f1000research.183314.1",
+      "summary": "Open science, Space missions, Data management"
     },
     {
       "name": "Fractal Nature of Galaxy Clustering in the Updated CfA Redshift Catalog",
-      "publisher": "Scientific Reports",
-      "releaseDate": "2026-01-25",
+      "publisher": "Scientific Reports 16, 6181 - W. M. Macek, D. A. Wójcik",
+      "releaseDate": "2026-01",
       "url": "https://doi.org/10.1038/s41598-026-36013-3",
-      "summary": "Scaling, Multifractals, Universe, Galaxies, Clustering, Mass distribution"
+      "summary": "Galaxies, Clustering, Multifractals, Large-scale structure"
     },
     {
       "name": "Searching for Universality of Turbulence in the Earth's Magnetosphere",
-      "publisher": "Journal of Geophysical Research: Space Physics",
-      "releaseDate": "2025-09-26",
+      "publisher": "Journal of Geophysical Research: Space Physics 130, e2025JA034020 - D. A. Wójcik, W. M. Macek",
+      "releaseDate": "2025-09",
       "url": "https://doi.org/10.1029/2025JA034020",
-      "summary": "Turbulence, Magnetic Fields, Solar Wind Plasma, Statistical Methods, Solar Wind / Magnetosphere Interactions"
+      "summary": "Turbulence, Magnetosphere, Magnetic reconnection, Solar wind - magnetosphere interactions"
     },
     {
       "name": "Testing for Markovian Character of Transfer of Fluctuations in Solar Wind Turbulence on Kinetic Scales",
-      "publisher": "Physical Review E.",
-      "releaseDate": "2024-08-12",
+      "publisher": "Physical Review E 110, 025203 - D. A. Wójcik, W. M. Macek",
+      "releaseDate": "2024-08",
       "url": "https://doi.org/10.1103/PhysRevE.110.025203",
-      "summary": "Turbulence, Plasma Physics, Statistical Physics, Thermodynamics, Fluid Dynamics"
+      "summary": "Solar wind, Turbulence, Kinetic scales, Plasma physics"
+    },
+    {
+      "name": "Next Generation Solar Wind Facility for Discovery Plasma Science",
+      "publisher": "FESAC White Paper - S. Dorfman, E. Lichko, et al., incl. D. A. Wójcik",
+      "releaseDate": "2024-02",
+      "url": "https://home.physics.ucla.edu/~sethd/fesac24/Solar_Wind_Machine_FESAC_White_Paper_240215.pdf",
+      "summary": "Laboratory astrophysics, Solar wind, Plasma facility"
     },
     {
       "name": "Statistical Analysis of Stochastic Magnetic Fluctuations in Space Plasma Based on the MMS Mission",
-      "publisher": "Monthly Notices of the Royal Astronomical Society",
-      "releaseDate": "2023-10-20",
+      "publisher": "Monthly Notices of the Royal Astronomical Society 526, 5779-5790 - W. M. Macek, D. A. Wójcik",
+      "releaseDate": "2023-09",
       "url": "https://doi.org/10.1093/mnras/stad2584",
-      "summary": "Magnetic Fields, Turbulence, Data Analysis, Statistical Methods, Heliosphere, Solar Wind"
+      "summary": "Magnetic fields, Turbulence, Magnetosheath, Solar wind"
     },
     {
       "name": "Magnetospheric Multiscale Observations of Markov Turbulence on Kinetic Scales",
-      "publisher": "The Astrophysical Journal",
-      "releaseDate": "2023-02-01",
+      "publisher": "The Astrophysical Journal 943, 152 - W. M. Macek, D. A. Wójcik, J. L. Burch",
+      "releaseDate": "2023-02",
       "url": "https://doi.org/10.3847/1538-4357/aca0a0",
-      "summary": "Solar Wind, Interplanetary Turbulence, Heliosphere, Interplanetary Physics, Space Plasmas, Magnetohydrodynamics"
+      "summary": "Interplanetary turbulence, Magnetosheath, Kinetic scales, Space plasmas"
     }
   ],
   "skills": [
@@ -165,11 +249,12 @@
         "MATLAB",
         "TeX",
         "Streamlit",
+        "Git",
         "SPEDAS",
         "PlasmaPy",
         "AstroPy",
         "SpacePy",
-        "Git"
+        "CDFlib"
       ]
     },
     {
@@ -186,26 +271,26 @@
       ]
     }
   ],
-"languages": [
+  "languages": [
     {
       "language": "Polish",
       "fluency": "Native",
-      "icon": "fa-solid fa-location-dot"
+      "icon": "fa-solid fa-language"
     },
     {
       "language": "English",
       "fluency": "Fluent",
-      "icon": "fa-solid fa-location-dot"
-    },
-    {
-      "language": "Japanese",
-      "fluency": "Basic",
-      "icon": "fa-solid fa-location-dot"
+      "icon": "fa-solid fa-language"
     },
     {
       "language": "German",
       "fluency": "Basic",
-      "icon": "fa-solid fa-location-dot"
+      "icon": "fa-solid fa-language"
+    },
+    {
+      "language": "Japanese",
+      "fluency": "Basic",
+      "icon": "fa-solid fa-language"
     }
   ],
   "interests": [
@@ -213,13 +298,32 @@
       "name": "Space Physics",
       "icon": "fa-solid fa-tag",
       "keywords": [
-        "Space Plasma",
-        "Turbulence",
-        "Solar Wind",
+        "Space plasma turbulence",
+        "Kinetic-scale dissipation",
+        "Magnetic reconnection",
+        "Solar wind",
+        "Magnetosheath",
         "Magnetosphere",
-        "Magnetic Reconnection",
-        "Stochastic Processes",
-        "Statistical Modeling"
+        "Multi-spacecraft analysis"
+      ]
+    },
+    {
+      "name": "Astrophysics",
+      "icon": "fa-solid fa-tag",
+      "keywords": [
+        "Galaxy clustering",
+        "Large-scale structure",
+        "Astrophysical plasmas"
+      ]
+    },
+    {
+      "name": "Methods",
+      "icon": "fa-solid fa-tag",
+      "keywords": [
+        "Stochastic modeling",
+        "Statistical physics",
+        "Machine learning",
+        "Data analysis"
       ]
     }
   ],
@@ -252,13 +356,63 @@
   ],
   "projects": [
     {
-      "name": "Turbulence and Magnetic Reconnection in Earth’s Space Environment",
-      "summary": "Data analysis on very small scales acquired from various space missions in the neighborhood of the Earth in space. With unprecedented high resolution of MMS observations in the solar wind and the magnetosphere this allows us to grasp the mechanisms driving magnetic reconnection, leading to a better description of space plasmas within kinetic theory.",
-      "organization": "National Science Centre, Poland",
-      "highlights": ["Solar and Interplanetary Physics", "Physics of the Earth's Interior", "Seismology, Geomagnetism, Earth's Gravity Field"],
+      "name": "Turbulence and Magnetic Reconnection in Earth's Space Environment",
+      "summary": "Doctoral scholarship holder. Analysis of high-resolution MMS mission data to study turbulence and reconnection in the solar wind and magnetosphere.",
+      "organization": "National Science Centre, Poland (NCN)",
+      "highlights": [
+        "Grant No. 2021/41/B/ST10/00823"
+      ],
       "startDate": "2022-01-01",
-      "endDate": "2025-08-01",
+      "endDate": "2025-07-01",
       "url": "https://www.ncn.gov.pl/en"
+    },
+    {
+      "name": "MMS Turbulence Lab",
+      "summary": "Open web application for browsing, slicing and analyzing MMS turbulence data in the browser.",
+      "highlights": [
+        "Python, Streamlit"
+      ],
+      "startDate": "2025-01-01",
+      "endDate": "present",
+      "url": "https://mms-data-slicer.streamlit.app"
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Scientific Reports (Springer Nature), New Astronomy (Elsevier), Entropy / Atmosphere (MDPI)",
+      "position": "Peer reviewer",
+      "location": "",
+      "url": "",
+      "startDate": "2025-01-01",
+      "endDate": "present",
+      "summary": "Reviewing manuscripts in space physics, astrophysics and complex systems.",
+      "highlights": []
+    },
+    {
+      "organization": "AGU, EGU, IAU, JpGU",
+      "position": "Member",
+      "location": "",
+      "url": "",
+      "startDate": "2023-01-01",
+      "endDate": "present",
+      "summary": "Member of the American Geophysical Union, European Geosciences Union, International Astronomical Union and Japan Geoscience Union.",
+      "highlights": []
+    }
+  ],
+  "awards": [
+    {
+      "title": "Ph.D. with Honors (Cum Laude)",
+      "date": "2025-09",
+      "awarder": "Space Research Centre, Polish Academy of Sciences",
+      "url": "",
+      "summary": "Distinction for progress in the doctoral work and for publication achievements."
+    },
+    {
+      "title": "Rector's Scholarships",
+      "date": "2016–2022",
+      "awarder": "Warsaw University of Technology; Cardinal Stefan Wyszyński University",
+      "url": "",
+      "summary": "Awarded during B.Sc. and both M.Sc. studies."
     }
   ]
 }

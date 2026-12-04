@@ -30,6 +30,8 @@
       <a href="https://cv.hal.science/{{ social[1] }}/" title="HAL"><i class="ai ai-hal"></i></a>
     {% when 'ieee_id' %}
       <a href="https://ieeexplore.ieee.org/author/{{ social[1] }}/" title="IEEE Xplore"><i class="ai ai-ieee"></i></a>
+    {% when 'iau_profile_id' %}
+      <a href="https://www.iau.org/Profile?ID={{ social[1] }}" title="IAU profile"><span class="iau-icon">IAU</span></a>
     {% when 'inspirehep_id' %}
       <a href="https://inspirehep.net/authors/{{ social[1] }}" title="Inspire HEP"><i class="ai ai-inspire"></i></a>
     {% when 'instagram_id' %}

@@ -1,11 +1,22 @@
+# Co-authors whose names become links in the publication lists.
+# Keys are lower-case last names without accents.
+
 "macek":
-  - firstname: ["Wiesław M."]
+  - firstname: ["Wiesław M.", "Wieslaw M.", "W. M."]
     url: http://users.cbk.waw.pl/~macek/
 
 "burch":
-  - firstname: ["James L."]
+  - firstname: ["James L.", "J. L."]
     url: https://scholar.google.com/citations?user=tU-9KFsAAAAJ&hl=en
 
+"pecora":
+  - firstname: ["Francesco", "F."]
+    url: https://orcid.org/0000-0003-4168-590X
+
 "wojcik":
-  - firstname: ["Dariusz A."]
-    url: https://dwojcik1.github.io
+  - firstname: ["Dariusz A.", "Dariusz", "D. A.", "D."]
+    url: https://dwojcik1.github.io/
+
+"giles":
+  - firstname: ["Barbara L.", "B. L."]
+    url: https://orcid.org/0000-0001-8054-825X

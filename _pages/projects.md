@@ -2,66 +2,66 @@
 layout: page
 title: Conferences & Projects
 permalink: /projects/
-description: Here you can find an expanding collection of my resources, works, and general information, as well as regular photos from various international conferences that I've attended and presented my work. You're welcome to download any materials that interest you, but I kindly ask that you provide proper citation if you make use of them in your own work. If you have any questions or would like to discuss anything further, don’t hesitate to reach out!
+description: International conferences and workshops where I have presented my work, with abstracts, posters and slides. You're welcome to download any materials that interest you, but please cite them if you use them in your own work. If you have any questions, don't hesitate to reach out!
 nav: true
 nav_order: 3
-display_categories: [Major conferences, Minor conferences]
+display_categories: ["2023", "2024", "2025", "2026", "2027"]
 horizontal: false
 ---
 
-Still in progress ...
+<!-- pages/projects.md : conferences grouped in tabs by year; the current year opens by default -->
+{% assign years = page.display_categories %}
+{% assign default_year = "2026" %}
 
-<!-- pages/projects.md -->
-<div class="projects">
-{% if site.enable_project_categories and page.display_categories %}
-  <!-- Display categorized projects -->
-  {% for category in page.display_categories %}
-  <a id="{{ category }}" href=".#{{ category }}">
-    <h2 class="category">{{ category }}</h2>
-  </a>
-  {% assign categorized_projects = site.projects | where: "category", category %}
-  {% assign sorted_projects = categorized_projects | sort: "importance" %}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal %}
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
+<ul class="nav nav-tabs year-tabs" id="conference-years" role="tablist">
+  {% for year in years %}
+    <li class="nav-item" role="presentation">
+      <a
+        class="nav-link{% if year == default_year %} active{% endif %}"
+        id="tab-{{ year }}"
+        data-toggle="tab"
+        href="#y{{ year }}"
+        role="tab"
+        aria-controls="y{{ year }}"
+        aria-selected="{% if year == default_year %}true{% else %}false{% endif %}"
+      >{{ year }}</a>
+    </li>
   {% endfor %}
+</ul>
 
-{% else %}
-
-<!-- Display projects without categories -->
-
-{% assign sorted_projects = site.projects | sort: "importance" %}
-
-  <!-- Generate cards for each project -->
-
-{% if page.horizontal %}
-
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
+<div class="tab-content projects pt-4" id="conference-years-content">
+  {% for year in years %}
+    {% assign year_projects = site.projects | where: "category", year | sort: "importance" %}
+    <div
+      class="tab-pane fade{% if year == default_year %} show active{% endif %}"
+      id="y{{ year }}"
+      role="tabpanel"
+      aria-labelledby="tab-{{ year }}"
+    >
+      {% if year_projects.size > 0 %}
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3">
+          {% for project in year_projects %}
+            {% include projects.liquid %}
+          {% endfor %}
+        </div>
+      {% else %}
+        <p class="text-muted empty-year">No conferences in {{ year }} yet. Stay tuned!</p>
+      {% endif %}
     </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-{% endif %}
+  {% endfor %}
 </div>
+
+<script>
+  // Open the tab named in the URL hash (e.g. /projects/#y2024) and keep the hash in sync.
+  document.addEventListener("DOMContentLoaded", function () {
+    if (window.location.hash && window.jQuery) {
+      var link = document.querySelector('#conference-years a[href="' + window.location.hash + '"]');
+      if (link) jQuery(link).tab("show");
+    }
+    if (window.jQuery) {
+      jQuery('#conference-years a[data-toggle="tab"]').on("shown.bs.tab", function (e) {
+        history.replaceState(null, "", e.target.getAttribute("href"));
+      });
+    }
+  });
+</script>

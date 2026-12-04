@@ -1,9 +1,57 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+# Badge colors and links for the "abbr" field of entries in _bibliography/papers.bib
+"ApJ":
+  url: https://iopscience.iop.org/journal/0004-637X
+  color: "#1f4e8c"
+"ApJL":
+  url: https://iopscience.iop.org/journal/2041-8205
+  color: "#2a5d9f"
+"ApJS":
+  url: https://iopscience.iop.org/journal/0067-0049
+  color: "#173d6e"
+"JGR":
+  url: https://agupubs.onlinelibrary.wiley.com/journal/21699402
+  color: "#0b6e99"
+"PRE":
+  url: https://journals.aps.org/pre/
+  color: "#8b1e3f"
+"MNRAS":
+  url: https://academic.oup.com/mnras
+  color: "#5b2c83"
+"SciRep":
+  url: https://www.nature.com/srep/
+  color: "#c0392b"
+"F1000":
+  url: https://f1000research.com
+  color: "#e86a10"
+"FESAC":
+  color: "#4a5a6a"
+"EGU":
+  url: https://www.egu.eu
+  color: "#0f70b7"
+"AGU":
+  url: https://www.agu.org
+  color: "#00205b"
+"IAU":
+  url: https://www.iau.org
+  color: "#33206b"
+"COSPAR":
+  url: https://cosparhq.cnes.fr
+  color: "#0a7a8c"
+"Invited":
+  color: "#b8860b"
+"EMCEI":
+  color: "#1f7a5a"
+"CHAOS":
+  color: "#2c6e91"
+"ΣΦ":
+  color: "#2e3a87"
+"Ph.D.":
+  color: "#6c757d"
+"M.Sc.":
+  color: "#8a939b"
+"THEMIS":
+  url: https://themis.ssl.berkeley.edu
+  color: "#7a2e1f"
 
-"PhysRev":
-  url: https://journals.aps.org/
-
-"Vision":
-  color: "#009f36"
+"B.Sc.":
+  color: "#8a939b"

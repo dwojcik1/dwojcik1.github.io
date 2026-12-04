@@ -2,91 +2,89 @@
 layout: about
 title: About me
 permalink: /
-subtitle: <a href='#'>About me</a>.
+subtitle: >
+  Space Plasma Physicist<br>
+  <a href="https://science.gsfc.nasa.gov/heliophysics/">NASA Goddard Space Flight Center</a>,
+  <a href="https://www.usra.edu">Universities Space Research Association</a>,
+  <a href="https://cbk.waw.pl/en/">Space Research Centre PAS</a>
 
 profile:
   align: right
-  image: DW.JPEG
+  image: DW_profile.jpg
   image_circular: true # crops the image to make it circular
   more_info: >
-    <p>Solar System Physics and Astrophysics Division</p>
-    <p>Space Research Centre PAS</p>
-    <p>Bartycka 18a, 00-716 Warsaw</p>
+    <p class="affil-name">NASA Goddard Space Flight Center</p>
+    <p>Heliophysics Science Division, Code 670</p>
+    <p>8800 Greenbelt Road, Greenbelt, MD 20771, USA</p>
+    <p class="affil-name">Universities Space Research Association</p>
+    <p>425 3rd Street SW, Suite 950</p>
+    <p>Washington, DC 20024, USA</p>
+    <p class="affil-name">Space Research Centre, Polish Academy of Sciences</p>
+    <p>Bartycka 18A, 00-716 Warsaw, Poland</p>
 
-news: true # includes a list of news items
+announcements:
+  enabled: false # news list switched off on the home page
+
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-Welcome!
-I'm **Dariusz Andrzej Wójcik**, **PhD**, Research Fellow (Space Physicist) at the Space Research Centre of Polish Academy of Sciences (SRC PAS) in [Warsaw](https://www.poland.travel/en/warsaw/), Poland.
-My work spans applied mathematics, stochastic processes, and space plasma physics.
+Welcome! I'm **Dariusz A. Wójcik**, PhD, an applied mathematician and a space plasma physicist studying how turbulent energy flows from large to very small scales in the solar wind and in Earth's magnetosphere, and how it is finally converted into heat and energetic particles.
+
+I am a **Research Assistant** at the [NASA Goddard Space Flight Center](https://www.nasa.gov/goddard/) in Greenbelt, Maryland, appointed through the [Universities Space Research Association (USRA)](https://www.usra.edu/), and a **Research Fellow** at the [Space Research Centre of the Polish Academy of Sciences (CBK PAN)](https://cbk.waw.pl/en/) in Warsaw, Poland.
 
 ---
- 
-## Background
 
-My academic path began in pure mathematics and quantitative finance. 
-I hold a B.Sc. in **Mathematics** (Finances) and two M.Sc. degrees in **Mathematics**, one in Economics and one in Insurance & Finance.
-My early research covered mathematical modeling in [Cybersecurity Insurance](https://dwojcik1.github.io/assets/pdf/MSc_PW.pdf) and Economics, and a [Stability Analysis of the Generalized Lorenz System](https://dwojcik1.github.io/assets/pdf/MSc_UKSW.pdf), all earned with Rector's Scholarships.
+## Working group at NASA Goddard
 
-I later completed my Ph.D. in **Space Physics** With Honors (**_Cum Laude_**) at the Space Research Centre, Polish Academy of Sciences, under supervision of [Prof. Wiesław M. Macek](http://users.cbk.waw.pl/~macek/), receiving a distinction for progress in doctoral work and publication achievements. 
-My thesis *Analysis of Markov Processes in Space Environment* developed and validated a stochastic-dynamical framework for turbulence at kinetic scales using high-resolution data from the NASA *Magnetospheric Multiscale* *(MMS)* mission.
+At Goddard I work in the group of **[Dr. David G. Sibeck](https://science.gsfc.nasa.gov/sci/bio/david.g.sibeck)**, which studies how the solar wind interacts with Earth's magnetosphere. My project, _Universality and complexity in space turbulence: a multi-mission, multi-scale stochastic and machine learning approach_, is sponsored by **Dr. David G. Sibeck** and **Dr. John C. Dorelli**. The group meets every Thursday for the seminar **_Science with David Sibeck_**, and guests are welcome to [join on Microsoft Teams](https://teams.microsoft.com/meet/249494044531856?p=ikAesx8yunRU5J8RyE).
 
 ---
 
 ## Research
 
-My work integrates advanced mathematical frameworks, such as Markov processes, Fokker-Planck and Langevin dynamics, and multifractal analysis, with observational space data to investigate how energy is transferred and dissipated in magnetospheric and heliospheric plasmas, using [R](https://cran.r-project.org), [Python](https://www.python.org), and [MATLAB](https://www.mathworks.com/products/matlab.html).
+I use spacecraft measurements to follow the turbulent cascade from fluid (magnetohydrodynamic) scales down to **ion and electron kinetic scales**, where collisionless plasma dissipates energy. Most of my work so far is based on NASA's four-satellite [Magnetospheric Multiscale (MMS)](https://mms.gsfc.nasa.gov) mission, and I am now also analyzing data from [THEMIS](https://science.nasa.gov/mission/themis/), [GOES](https://www.goes.noaa.gov), [Cluster](https://www.esa.int/Science_Exploration/Space_Science/Cluster) and [Parker Solar Probe](https://science.nasa.gov/mission/parker-solar-probe/). From the data I build statistical models of how fluctuations change from one scale to the next. They show where the cascade loses its memory of larger scales, how anisotropic the energy transfer is, and when sudden, intermittent events replace smooth energy transfer.
 
-Key directions of my research:
+**Current research directions**
 
-- Testing universality of the Markovian turbulence cascade across the Earth's magnetosphere using *MMS* multi-region data;
-- Extending the Fokker-Planck / jump-diffusion framework to inner heliosphere measurements from NASA Parker Solar Probe, THEMIS, and ESA Cluster, BepiColombo missions; 
-- Characterizing intermittency and scale-invariance breakdown at day-side reconnection jets using Partial Variance of Increments (PVI) and multifractal spectra;
-- Investigating space plasma dynamics, turbulence, and magnetic reconnection in the Earth's magnetosphere, with a focus on kinetic-scale energy dissipation mechanisms using high-resolution *MMS* data;
-- Fractal and multifractal analysis of large-scale structure in the universe, including galaxy clustering in redshift catalogs;
+{: .research-directions}
+- **Kinetic-scale turbulence seen by four spacecraft.** Using all four MMS probes at once, I reconstruct the cascade in the magnetosheath in three dimensions. This shows how strongly the spacecraft "feel" the same turbulence, that energy transfer is much stronger perpendicular to the magnetic field, and that the cascade becomes memoryless only below the ion scale.
+- **Universal turbulence or local physics?** I compare turbulence in ten regions of the magnetosphere, from the bow shock and magnetosheath to the plasma sheet and reconnection jets. The cascade behaves in the same way almost everywhere, but the scaling breaks down in **day-side reconnection jets**, where intense, localized energy conversion takes over.
+- **Electric-field cascade and intermittent jumps.** The electric field is what actually accelerates and heats particles. I study how electric-field fluctuations cascade to kinetic scales and how much of the energy transfer happens through sudden jumps linked to thin current sheets and reconnection sites.
+- **Magnetic reconnection and electron diffusion regions.** Together with students at CBK PAN, I search MMS data for reconnection events and electron diffusion regions (EDRs), and compare them with simulations of a dipole magnetic field.
+- **Multi-mission view of the heliosphere.** I am combining MMS with THEMIS, GOES, Cluster and Parker Solar Probe data to see how turbulence differs across the magnetosphere and changes with distance from the Sun, and I am adding machine-learning methods to classify plasma regions and events at scale.
+- **From space plasmas to galaxies.** With Prof. Wiesław M. Macek, I study the clustering of galaxies in large redshift surveys and the transition from multifractality to homogeneity in the galaxy distribution, and compare this with the scaling of turbulence in the heliosphere.
 
-My research findings have been published in [The Astrophysical Journal](https://iopscience.iop.org/journal/0004-637X), [Journal of Geophysical Research](https://agupubs.onlinelibrary.wiley.com/journal/21562202), and [Physical Review](https://journals.aps.org), among others.
-I regularly present at international conferences including [European Geosciences Union](https://www.egu.eu) and [American Geophysical Union](https://www.agu.org), and have given an invited talk at [Cluster-Plasma Observatory](https://plasma-observatory.inaf.it/cluster-plasma-observatory-workshop/) (2025) workshop in Paris. 
-Since September 2025 I'm a Research Fellow at SRC PAS, working on cosmic plasma analysis across the magnetosphere, heliosphere, and astrophysical environments. 
-I'm also a member of EGU, AGU, and JpGU, and serve as a peer reviewer for *Scientific Reports* (Springer Nature).
+My results have been published in [The Astrophysical Journal](https://iopscience.iop.org/journal/0004-637X), [The Astrophysical Journal Supplement Series](https://iopscience.iop.org/journal/0067-0049), [Journal of Geophysical Research: Space Physics](https://agupubs.onlinelibrary.wiley.com/journal/21699402), [Physical Review E](https://journals.aps.org/pre/), [Monthly Notices of the Royal Astronomical Society](https://academic.oup.com/mnras), and [Scientific Reports](https://www.nature.com/srep/). I regularly present at the [EGU](https://www.egu.eu) and [AGU](https://www.agu.org) meetings and at [COSPAR](https://cosparhq.cnes.fr), and gave an invited talk at the [Cluster - Plasma Observatory](https://plasma-observatory.inaf.it/cluster-plasma-observatory-workshop/) workshop in Paris (2025).
 
----
- 
-## *MMS* Turbulence Lab *(under development)*
-
-I'm building a web-based analysis tool that lets researchers explore the *MMS* mission data in the browser. 
-The app currently supports turbulence data slicing, visualization, and basic statistical analysis across magnetospheric regions, with more analysis options actively being added.
-
-**[→ Open MMS Turbulence Lab](https://mms-data-slicer.streamlit.app)**
-
-> **Note:** The app is hosted on Streamlit Community Cloud and may enter a sleep state. If the page is inactive, click *"Yes, get this app back up!"* to wake it — it will load within a minute.
- 
----
-
-## Methods and tools
- 
-`Fokker-Planck equation` · `Kramers-Moyal coefficients` · `Markov processes` · `Stochastic differential equations` · `Jump-diffusion models` · `Multifractal analysis` · `PVI & intermittency` · `Structure functions` · `Kappa distributions` · `R` · `Python` · `MATLAB` · `IDL / SPEDAS` · `Streamlit` · `MMS mission data` · `Parker Solar Probe` · `BepiColombo` · `Cluster / THEMIS`
-
----
- 
-## Beyond research
-
-On this website, you’ll find a portfolio of my projects, articles, conference materials, and lectures. 
-Hopefully in the near future I'll also add a blog discussing the latest trends in statistics, AI, machine learning, and cybersecurity.
-
-When I’m not immersed in science, I enjoy reading psychology books, playing strategy games, playing snooker, and spending quality time with my family.
-
-I invite you to explore my work - and if you’re interested in collaborating or have a project in mind, feel free to reach out, using the links. 
-Whether you’re a researcher, PhD cancdidate, student, or industry professional in need of rigorous quantitative solutions, I’m always open to connecting and exploring new opportunities!
+A short overview of recent results, with figures from the papers, is on the [Research and Teaching](/teaching/) page.
 
 ---
 
-<!---
-Write your biography here.  Link to your favorite [subreddit](http://reddit.com). You can put a picture in. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+## Funding and collaboration
 
-Put your address / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+I am actively seeking grant funding to extend this research, for example from [NSF](https://www.nsf.gov), [NASA](https://science.nasa.gov/researchers/sara/grant-solicitations/), [ESA](https://www.esa.int) and [NCN](https://www.ncn.gov.pl/en). I am also open to collaboration with like-minded researchers, PhD candidates and students working on space plasma turbulence, magnetic reconnection or large-scale structure. If you would like to work together, please get in touch using the links at the bottom of this page.
 
-Link to your social media connections. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below.
---->
+---
+
+## Background
+
+I came to space physics from mathematics. I hold a B.Sc. in **Mathematics** (Finance) and two M.Sc. degrees in **Mathematics**, in Economics ([Stability Analysis of the Generalized Lorenz System](/assets/pdf/MSc_UKSW.pdf)) and in Insurance & Finance ([Cybersecurity Insurance Modeling](/assets/pdf/MSc_PW.pdf)), all with Rector's Scholarships.
+
+I then completed my Ph.D. in **Space Physics** with honors (**_Cum Laude_**) at CBK PAN under the supervision of [Prof. Wiesław M. Macek](http://users.cbk.waw.pl/~macek/), receiving a distinction for progress in doctoral work and publication achievements. My thesis, [_Analysis of Markov Processes in Space Environment_](/assets/pdf/PhD25.pdf), showed with high-resolution MMS data that the turbulent cascade in near-Earth space can be described as a scale-by-scale random process down to kinetic scales, which links the measured, strongly non-Gaussian (kappa-like) fluctuations to the physics of energy transfer.
+
+I am a member of the [AGU](https://www.agu.org), [EGU](https://www.egu.eu), [IAU](https://www.iau.org/Profile?ID=43745) and [JpGU](https://www.jpgu.org/en/), and a reviewer for [_Scientific Reports_](https://www.nature.com/srep/) (Springer Nature), [_New Astronomy_](https://www.sciencedirect.com/journal/new-astronomy) (Elsevier), and [_Entropy_](https://www.mdpi.com/journal/entropy) / [_Atmosphere_](https://www.mdpi.com/journal/atmosphere) (MDPI).
+
+On this website you'll find my publications, conference contributions, teaching, and CV. When I'm not doing science, I enjoy reading psychology books, playing strategy games and snooker, and spending time with my family.
+
+---
+
+## MMS Turbulence Lab _(under development)_
+
+I'm building a web application that lets researchers explore MMS data in the browser: select time intervals across magnetospheric regions, visualize turbulent fluctuations, and run basic statistical analyses, with more options being added.
+
+<div class="link-buttons">
+  <a class="btn btn-sm z-depth-0" href="https://mms-data-slicer.streamlit.app">Open the app</a>
+</div>
+
+> **Note:** The app is hosted on Streamlit Community Cloud and may go to sleep when unused. If so, click _"Yes, get this app back up!"_; it will be ready within a minute.
