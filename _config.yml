@@ -11,8 +11,7 @@ contact_note: >
   e-mail is the best way to reach me!
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Dariusz A. Wójcik, PhD - Space Plasma Physicist, Research Assistant with the Universities Space Research Association at NASA Goddard Space Flight Center, and Research Fellow at the Space Research Centre PAS, studying turbulence, kinetic-scale dissipation and magnetic reconnection with NASA's MMS mission.
-footer_text: >
-  Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
+footer_text: ""
 keywords: Space Physics, Space Plasma, Turbulence, Magnetic Reconnection, Magnetosphere, Solar Wind, MMS, Heliophysics, Astrophysics, NASA Goddard # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: favicon.png # the favicon (alternatively, provide image name in /assets/img/)
