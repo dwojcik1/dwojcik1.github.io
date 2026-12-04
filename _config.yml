@@ -74,7 +74,7 @@ og_image: https://dwojcik1.github.io/assets/img/social_preview.jpg # The site-wi
 google_analytics: # your Google Analytics measurement ID (format: G-XXXXXXXXXX)
 cronitor_analytics: # cronitor RUM analytics site ID (format: XXXXXXXXX)
 pirsch_analytics: # your Pirsch analytics site ID (length 32 characters)
-goatcounter_code: # GoatCounter site code, e.g. dwojcik for dwojcik.goatcounter.com (visitor statistics, no cookies)
+goatcounter_code: dwojcik # GoatCounter site code, e.g. dwojcik for dwojcik.goatcounter.com (visitor statistics, no cookies)
 openpanel_analytics: # your Openpanel analytics client ID (format: XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX)
 
 # For Google Search Console, see https://support.google.com/webmasters/answer/9008080?hl=en#meta_tag_verification&zippy=%2Chtml-tag

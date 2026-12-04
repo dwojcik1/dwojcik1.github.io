@@ -15,3 +15,6 @@ _data/citations.yml
 
 # The Liquid formatter is not stable on the BibTeX highlight block in this file
 _layouts/bib.liquid
+
+# Google Search Console verification file must stay byte-for-byte as issued
+google*.html
