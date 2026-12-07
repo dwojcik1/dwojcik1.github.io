@@ -87,7 +87,7 @@ On this website you'll find my publications, conference contributions, teaching,
 I'm building a web application that lets researchers explore MMS data in the browser: select time intervals across magnetospheric regions, visualize turbulent fluctuations, and run basic statistical analyses, with more options being added.
 
 <div class="link-buttons">
-  <a class="btn btn-sm z-depth-0" href="https://mms-data-slicer.streamlit.app">Open the app</a>
+  <a class="btn btn-sm z-depth-0" href="https://mms-turbulence-lab.streamlit.app">Open the app</a>
 </div>
 
 > **Note:** The app is hosted on Streamlit Community Cloud and may go to sleep when unused. If so, click _"Yes, get this app back up!"_; it will be ready within a minute.
