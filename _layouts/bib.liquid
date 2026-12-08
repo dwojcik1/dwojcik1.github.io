@@ -197,7 +197,7 @@
     {% if entry.type == 'article' or entry.type == 'unpublished' %}
       {% capture entrytype %}<em>{{ entry.journal }}</em>{% if entry.status %} ({{ entry.status }}){% endif %}{% endcapture %}
     {% elsif proceedings contains entry.type %}
-      {% capture entrytype %}<em>In {{ entry.booktitle }}</em>{% endcapture %}
+      {% capture entrytype %}<em>{{ entry.booktitle }}</em>{% endcapture %}
     {% elsif thesis contains entry.type %}
       {% capture entrytype %}<em>{{ entry.school }}</em>{% endcapture %}
     {% else %}

@@ -37,6 +37,15 @@
   }
 }
 
+// Co-author names keep their links (ORCID or homepage) but look like plain text
+.publications ol.bibliography li .author a:not(.self-author),
+.publications ol.bibliography li .author a:not(.self-author):hover,
+.publications ol.bibliography li .author a:not(.self-author):focus {
+  color: inherit !important;
+  border-bottom: none !important;
+  text-decoration: none !important;
+}
+
 // ---------- Publications page section headings ----------
 .publications h2.bibliography-section {
   margin-top: 2.5rem;
@@ -518,5 +527,30 @@ article b,
   .card-text {
     font-size: 0.95rem;
     margin-top: 0.6rem;
+  }
+}
+
+// Justified running text on tablets and desktops. Phones keep left-aligned text, where narrow
+// lines would open large gaps between words. Short conference cards and lists of links stay as they were.
+@media (min-width: 576px) {
+  .post-description,
+  article p:not(.card-text):not(.hl-ref):not(.desc),
+  article li,
+  .hl-card .card-text,
+  .research-project .card-text {
+    text-align: justify;
+    -webkit-hyphens: auto;
+    hyphens: auto;
+  }
+
+  article .contact-block p,
+  article .research-project .rp-host,
+  article .research-project .rp-people,
+  .publications .bibliography li {
+    text-align: left !important;
+  }
+
+  .publications .bibliography li .abstract p {
+    text-align: justify !important;
   }
 }

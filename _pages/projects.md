@@ -65,7 +65,7 @@ horizontal: false
           <h2 class="card-title">{{ rp.title }}</h2>
           <p class="rp-host">{{ rp.where | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
           <p class="rp-people">
-            {{ rp.people }}. My role: {{ rp.role }}.{% if rp.grant %} {{ rp.grant }}.{% endif %}
+            {{ rp.people }}. Role: {{ rp.role }}.{% if rp.grant %} {{ rp.grant }}.{% endif %}{% if rp.support %} {{ rp.support }}.{% endif %}
           </p>
           <p class="card-text">{{ rp.summary }}</p>
         </div>
