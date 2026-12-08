@@ -60,7 +60,7 @@ I use spacecraft measurements to follow the turbulent cascade from fluid (magnet
 
 My results have been published in [The Astrophysical Journal](https://iopscience.iop.org/journal/0004-637X), [The Astrophysical Journal Supplement Series](https://iopscience.iop.org/journal/0067-0049), [Journal of Geophysical Research: Space Physics](https://agupubs.onlinelibrary.wiley.com/journal/21699402), [Physical Review E](https://journals.aps.org/pre/), [Monthly Notices of the Royal Astronomical Society](https://academic.oup.com/mnras), and [Scientific Reports](https://www.nature.com/srep/). I regularly present at the [EGU](https://www.egu.eu) and [AGU](https://www.agu.org) meetings and at [COSPAR](https://cosparhq.cnes.fr), and gave an invited talk at the [Cluster - Plasma Observatory](https://plasma-observatory.inaf.it/cluster-plasma-observatory-workshop/) workshop in Paris (2025).
 
-A short overview of recent results, with figures from the papers, is on the [Research and Teaching](/teaching/) page.
+A short overview of recent results, with figures from the papers, is on the [Research & Teaching](/teaching/) page.
 
 ---
 

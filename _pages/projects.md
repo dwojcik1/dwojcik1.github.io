@@ -28,6 +28,9 @@ horizontal: false
       >{{ year }}</a>
     </li>
   {% endfor %}
+  <li class="nav-item" role="presentation">
+    <a class="nav-link" id="tab-projects" data-toggle="tab" href="#projects" role="tab" aria-controls="projects" aria-selected="false">Projects</a>
+  </li>
 </ul>
 
 <div class="tab-content projects pt-4" id="conference-years-content">
@@ -50,6 +53,25 @@ horizontal: false
       {% endif %}
     </div>
   {% endfor %}
+
+  <div class="tab-pane fade" id="projects" role="tabpanel" aria-labelledby="tab-projects">
+    {% for rp in site.data.research_projects %}
+      <div class="card research-project mb-4">
+        <div class="card-body">
+          <div class="rp-meta">
+            <span class="rp-period">{{ rp.period }}</span>
+            <span class="badge rp-status rp-{{ rp.status }}">{{ rp.status }}</span>
+          </div>
+          <h2 class="card-title">{{ rp.title }}</h2>
+          <p class="rp-host">{{ rp.where | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+          <p class="rp-people">
+            {{ rp.people }}. My role: {{ rp.role }}.{% if rp.grant %} {{ rp.grant }}.{% endif %}
+          </p>
+          <p class="card-text">{{ rp.summary }}</p>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
 </div>
 
 <script>

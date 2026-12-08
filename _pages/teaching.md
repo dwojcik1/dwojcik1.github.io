@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /teaching/
-title: Research and Teaching
+title: Research & Teaching
 description: Recent research results, student supervision, and outreach. If you are a student interested in space plasma physics and spacecraft data, don't hesitate to reach out!
 nav: true
 nav_order: 4

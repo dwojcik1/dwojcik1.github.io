@@ -1,0 +1,22 @@
+# Research projects shown in the "Projects" tab of the Conferences & Projects page (newest first).
+- title: "Universality and complexity in space turbulence: a multi-mission, multi-scale stochastic and machine learning approach"
+  where: "[NASA Goddard Space Flight Center](https://science.gsfc.nasa.gov/heliophysics/), Heliophysics Science Division (Code 670), through the [Universities Space Research Association](https://www.usra.edu/) (USRA)"
+  people: "Sponsors: Dr. David G. Sibeck and Dr. John C. Dorelli"
+  role: Research Assistant
+  period: 2026 – present
+  summary: >
+    Tests whether the stochastic (Markov) description of the turbulent cascade holds across
+    the solar wind, magnetosheath and magnetosphere, combining MMS, THEMIS, GOES, Cluster and
+    Parker Solar Probe data with machine learning.
+  status: ongoing
+
+- title: "Turbulence and Magnetic Reconnection in Earth's Space Environment"
+  where: "Funded by the [National Science Centre, Poland](https://www.ncn.gov.pl/en) (NCN), carried out at the [Space Research Centre, Polish Academy of Sciences](https://cbk.waw.pl/en/) (CBK PAN)"
+  people: "Principal investigator: Prof. Wiesław M. Macek"
+  role: Doctoral scholarship holder
+  period: 2022 – 2025
+  grant: Grant No. 2021/41/B/ST10/00823
+  summary: >
+    Analysis of high-resolution MMS data to study turbulence and magnetic reconnection in the
+    solar wind and the magnetosphere, including the Markov character of the cascade on kinetic scales.
+  status: completed

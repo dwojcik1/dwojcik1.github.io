@@ -8,7 +8,7 @@ middle_name: A.
 last_name: Wójcik
 email: dwojcik@cbk.waw.pl
 contact_note: >
-  e-mail is the best way to reach me!
+  <a href="mailto:dwojcik@cbk.waw.pl">e-mail</a> is the best way to reach me!
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Dariusz A. Wójcik, PhD - Space Plasma Physicist, Research Assistant with the Universities Space Research Association at NASA Goddard Space Flight Center, and Research Fellow at the Space Research Centre PAS, studying turbulence, kinetic-scale dissipation and magnetic reconnection with NASA's MMS mission.
 footer_text: ""
@@ -313,6 +313,7 @@ filtered_bibtex_keywords:
     slides,
     status,
     supp,
+    topics,
     video,
     website,
   ]

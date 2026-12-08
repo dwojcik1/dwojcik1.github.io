@@ -240,13 +240,73 @@
         },
         "url": "{{ page.url | prepend: site.baseurl | prepend: site.url }}",
         "@type": "{% if is_blog_post %}BlogPosting{% else %}WebSite{% endif %}",
-        "description": "{% if page.description %}{{ page.description }}{% else if site.description %}{{ site.description }}{% endif %}",
+        "description": {% if page.description %}{{ page.description | strip | jsonify }}{% else %}{{ site.description | strip | jsonify }}{% endif %},
         "headline": "{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}",
         {% if sameaslinks != blank %}
         "sameAs": {{ sameaslinks | jsonify }},
         {% endif %}
         "name": "{{ author_name }}",
         "@context": "https://schema.org"
+    }
+  </script>
+{% endif %}
+
+{% if site.serve_schema_org and page.permalink == '/' %}
+  <!-- Schema.org Person (home page only): tells search engines that these profiles belong to one person -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": "{{ site.url }}{{ site.baseurl }}/",
+      "mainEntity": {
+        "@type": "Person",
+        "@id": "{{ site.url }}{{ site.baseurl }}/#person",
+        "name": "Dariusz A. Wójcik",
+        "givenName": "Dariusz",
+        "additionalName": "Andrzej",
+        "familyName": "Wójcik",
+        "alternateName": ["Dariusz Andrzej Wójcik", "Dariusz Wójcik", "Dariusz Wojcik", "D. A. Wójcik"],
+        "honorificSuffix": "PhD",
+        "jobTitle": "Space Plasma Physicist",
+        "description": "Space plasma physicist studying turbulence, kinetic-scale dissipation and magnetic reconnection in near-Earth space with NASA's MMS mission, and the large-scale structure of the Universe.",
+        "url": "{{ site.url }}{{ site.baseurl }}/",
+        "image": "{{ site.url }}{{ site.baseurl }}/assets/img/DW_profile.jpg",
+        "email": "mailto:{{ site.email }}",
+        "worksFor": [
+          { "@type": "Organization", "name": "NASA Goddard Space Flight Center", "url": "https://www.nasa.gov/goddard/" },
+          { "@type": "Organization", "name": "Universities Space Research Association", "url": "https://www.usra.edu/" },
+          { "@type": "Organization", "name": "Space Research Centre, Polish Academy of Sciences (CBK PAN)", "url": "https://cbk.waw.pl/en/" }
+        ],
+        "alumniOf": [
+          { "@type": "Organization", "name": "Space Research Centre, Polish Academy of Sciences (CBK PAN)", "url": "https://cbk.waw.pl/en/" },
+          { "@type": "CollegeOrUniversity", "name": "Warsaw University of Technology" },
+          { "@type": "CollegeOrUniversity", "name": "Cardinal Stefan Wyszyński University in Warsaw" }
+        ],
+        "knowsAbout": [
+          "Space plasma physics",
+          "Plasma turbulence",
+          "Magnetic reconnection",
+          "Magnetospheric Multiscale (MMS) mission",
+          "Markov processes",
+          "Multifractal analysis",
+          "Large-scale structure of the Universe"
+        ],
+        "memberOf": [
+          { "@type": "Organization", "name": "American Geophysical Union" },
+          { "@type": "Organization", "name": "European Geosciences Union" },
+          { "@type": "Organization", "name": "International Astronomical Union" },
+          { "@type": "Organization", "name": "Japan Geoscience Union" }
+        ],
+        "identifier": { "@type": "PropertyValue", "propertyID": "ORCID", "value": "{{ site.data.socials.orcid_id }}" },
+        "sameAs": [
+          "https://orcid.org/{{ site.data.socials.orcid_id }}",
+          "https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}",
+          "https://www.researchgate.net/profile/{{ site.data.socials.research_gate_profile }}",
+          "https://science.gsfc.nasa.gov/sci/bio/dariusz.a.wojcik",
+          "https://www.iau.org/Profile?ID=43745",
+          "https://github.com/dwojcik1"
+        ]
+      }
     }
   </script>
 {% endif %}
