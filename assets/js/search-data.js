@@ -23,8 +23,8 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{id: "nav-research-and-teaching",
-          title: "Research and Teaching",
+        },{id: "nav-research-amp-teaching",
+          title: "Research &amp; Teaching",
           description: "Recent research results, student supervision, and outreach. If you are a student interested in space plasma physics and spacecraft data, don&#39;t hesitate to reach out!",
           section: "Navigation",
           handler: () => {
