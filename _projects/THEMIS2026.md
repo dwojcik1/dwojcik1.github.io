@@ -12,8 +12,10 @@ The [THEMIS/ARTEMIS Science Working Team (SWT) meeting](https://themis.igpp.ucla
 
 ### My contribution
 
-<u>Talk:</u> _Stochastic Reconstruction of the Kinetic Scale Cascade in Space Plasmas_
+<u>Talk:</u> _Stochastic Reconstruction of the Kinetic Scale Cascade in Space Plasmas Based on MMS_
 
-**D. A. Wójcik**. How multi-spacecraft measurements reveal the three-dimensional structure and anisotropy of the turbulent cascade at kinetic scales, and how this approach can be applied to THEMIS and ARTEMIS data.
+**D. A. Wójcik**, with collaborators F. Pecora, W. M. Macek, J. L. Burch and D. G. Sibeck. Treating the four MMS spacecraft in the magnetosheath as one coupled stochastic system, I showed that the magnetic cascade has no memory (it is a Markov process) down to about 73 km, close to the ion inertial length. The four probes are strongly coupled, the fluctuations follow heavy-tailed kappa distributions, and the energy transfer is dominated by fluctuations perpendicular to the magnetic field. I then outlined how the larger THEMIS and ARTEMIS separations, from about 100 km to several Earth radii, can extend this description from kinetic to fluid scales and from the magnetosheath to the solar wind.
+
+[Download the slides (PDF)](/assets/pdf/THEMIS26_slides.pdf)
 
 See the meeting contribution {% cite THEMIS26 %}.

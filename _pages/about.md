@@ -84,7 +84,7 @@ On this website you'll find my publications, conference contributions, teaching,
 
 ## MMS Turbulence Lab _(under development)_
 
-I'm building a web application that lets researchers explore MMS data in the browser: select time intervals across magnetospheric regions, visualize turbulent fluctuations, and run basic statistical analyses, with more options being added.
+A web application that lets researchers explore MMS data in the browser: select time intervals across magnetospheric regions, visualize turbulent fluctuations, and run basic statistical analyses, with more options being added.
 
 <div class="link-buttons">
   <a class="btn btn-sm z-depth-0" href="https://mms-turbulence-lab.streamlit.app">Open the app</a>
@@ -102,8 +102,10 @@ I'm building a web application that lets researchers explore MMS data in the bro
 
 **NASA Goddard Space Flight Center**, Heliophysics Science Division, Code 670, 8800 Greenbelt Road, Greenbelt, MD 20771, USA
 
+**Universities Space Research Association**, 425 3rd Street SW, Suite 950, Washington, DC 20024, USA
+
 **Space Research Centre, Polish Academy of Sciences**, Bartycka 18A, 00-716 Warsaw, Poland
 
-You can also find me on [NASA Science](https://science.gsfc.nasa.gov/sci/bio/dariusz.a.wojcik), [ORCID](https://orcid.org/0000-0002-2658-6068), [Google Scholar](https://scholar.google.com/citations?user=HdrTzmAAAAAJ), [ResearchGate](https://www.researchgate.net/profile/Dariusz-Wojcik-8/) and the [IAU](https://www.iau.org/Profile?ID=43745).
+You can also find me on [ORCID](https://orcid.org/0000-0002-2658-6068), [Google Scholar](https://scholar.google.com/citations?user=HdrTzmAAAAAJ), [ResearchGate](https://www.researchgate.net/profile/Dariusz-Wojcik-8/), [NASA Science](https://science.gsfc.nasa.gov/sci/bio/dariusz.a.wojcik) and the [IAU](https://www.iau.org/Profile?ID=43745).
 
 </div>
