@@ -318,11 +318,19 @@
     },
     {
       "name": "MMS Turbulence Lab",
-      "summary": "Open web application for browsing, slicing and analyzing MMS turbulence data in the browser.",
+      "summary": "Open web application for turbulence analysis of NASA MMS data in the browser: spectra, PDFs, structure functions, kurtosis, energy cascade rate and PVI.",
       "highlights": ["Python, Streamlit"],
       "startDate": "2025-01-01",
       "endDate": "present",
       "url": "https://mms-turbulence-lab.streamlit.app"
+    },
+    {
+      "name": "THEMIS Turbulence Lab",
+      "summary": "Companion web application with the same analysis methods for NASA THEMIS and ARTEMIS data.",
+      "highlights": ["Python, Streamlit, PySPEDAS"],
+      "startDate": "2026-12-01",
+      "endDate": "present",
+      "url": "https://themis-turbulence-lab.streamlit.app"
     }
   ],
   "volunteer": [

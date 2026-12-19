@@ -82,15 +82,16 @@ On this website you'll find my publications, conference contributions, teaching,
 
 ---
 
-## MMS Turbulence Lab _(under development)_
+## MMS and THEMIS Turbulence Labs _(under development)_
 
-A web application that lets researchers explore MMS data in the browser: select time intervals across magnetospheric regions, visualize turbulent fluctuations, and run basic statistical analyses, with more options being added.
+Two browser applications for turbulence analysis of NASA mission data: one for the four MMS spacecraft, and one for the five THEMIS probes, including the two ARTEMIS probes in lunar orbit. Each loads field and plasma data for a chosen interval, places it against the upstream solar wind and the magnetospheric region, and computes plasma parameters, power and wavelet spectra with ranges classified by plasma scale, PDFs, structure functions and kurtosis, the energy cascade rate and PVI.
 
 <div class="link-buttons">
-  <a class="btn btn-sm z-depth-0" href="https://mms-turbulence-lab.streamlit.app">Open the app</a>
+  <a class="btn btn-sm z-depth-0" href="https://mms-turbulence-lab.streamlit.app">Open MMS App</a>
+  <a class="btn btn-sm z-depth-0" href="https://themis-turbulence-lab.streamlit.app">Open THEMIS App</a>
 </div>
 
-> **Note:** The app is hosted on Streamlit Community Cloud and may go to sleep when unused. If so, click _"Yes, get this app back up!"_; it will be ready within a minute.
+> **Note:** The apps are hosted on Streamlit Community Cloud and may go to sleep when unused. If so, click _"Yes, get this app back up!"_; it will be ready within a minute.
 
 ---
 
