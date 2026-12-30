@@ -18,4 +18,4 @@ The [THEMIS/ARTEMIS Science Working Team (SWT) meeting](https://themis.igpp.ucla
 
 [Download the slides (PDF)](/assets/pdf/THEMIS26_slides.pdf)
 
-See the meeting contribution {% cite THEMIS26 %}.
+See the meeting contribution {% cite THEMIS26 %} and the published paper {% cite ApJS26 %}.
