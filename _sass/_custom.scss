@@ -555,18 +555,18 @@ article b,
   }
 }
 
-// Logo: a W whose swings shrink from large to small scales, like the turbulent cascade
+// Logo: Earth with the bow shock curving in front of it
 .site-logo {
   height: 1em;
   width: auto;
   margin-right: 0.1em;
   vertical-align: -0.15em;
 
-  .site-logo-large {
-    stroke: currentColor;
+  .site-logo-earth {
+    fill: currentColor;
   }
 
-  .site-logo-small {
+  .site-logo-shock {
     stroke: var(--global-theme-color);
   }
 }
