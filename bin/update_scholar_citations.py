@@ -1,132 +1,111 @@
 #!/usr/bin/env python
+"""Save the Google Scholar citation counts to _data/citations.yml.
 
-import os
+Reads the public profile page directly. If Google refuses the request (it often does for
+cloud servers), the counts are read through shields.io instead, keeping the saved titles.
+Exits with an error, and leaves the file alone, if neither source works.
+"""
+
+import html
+import json
+import re
 import sys
+import urllib.parse
+import urllib.request
+from datetime import date, datetime
+
 import yaml
-from datetime import datetime
-from scholarly import scholarly
+
+OUTPUT_FILE = "_data/citations.yml"
+REFRESH_DAYS = 7  # rewrite the date at least this often, which also keeps the schedule active
+ROWS = 14
 
 
-def load_scholar_user_id() -> str:
-    """Load the Google Scholar user ID from the configuration file."""
-    config_file = "_data/socials.yml"
-    if not os.path.exists(config_file):
-        print(
-            f"Configuration file {config_file} not found. Please ensure the file exists and contains your Google Scholar user ID."
-        )
-        sys.exit(1)
+def get(url: str) -> str:
+    request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(request, timeout=30) as response:
+        charset = response.headers.get_content_charset() or "utf-8"
+        return response.read().decode(charset, errors="replace")
+
+
+def from_profile(url: str) -> dict:
+    papers = {}
+    for row in re.findall(r'<tr class="gsc_a_tr">.*?</tr>', get(url), re.S):
+        pub_id = re.search(r"citation_for_view=([\w-]+:[\w-]+)", row)
+        title = re.search(r'class="gsc_a_at">(.*?)</a>', row, re.S)
+        cited = re.search(r"gsc_a_ac[^>]*>(\d*)<", row)
+        year = re.search(r"gsc_a_h[^>]*>(\d{4})<", row)
+        if not (pub_id and title and cited):
+            continue
+        papers[pub_id[1]] = {
+            "title": html.unescape(re.sub(r"<[^>]+>", "", title[1])).strip(),
+            "year": year[1] if year else "",
+            "citations": int(cited[1] or 0),
+        }
+    return papers
+
+
+def from_shields(url: str, user: str, known: dict) -> dict:
+    row = r"citation_for_view=[^:]+:([\w-]{12}).*?gsc_a_ac[^>]*>(\d*)<"
+    pattern = ""
+    for _ in range(ROWS - 1):
+        pattern = f"(?:.*?{row}{pattern})?"
+    query = urllib.parse.urlencode(
+        {
+            "url": url,
+            "search": f"(?s){row}{pattern}",
+            "replace": ",".join(f"${2 * i + 1}:${2 * i + 2}" for i in range(ROWS)),
+            "label": "scholar",
+        }
+    )
+    reply = json.loads(get(f"https://img.shields.io/badge/dynamic/regex.json?{query}"))
+    papers = {}
+    for pub_id, cited in re.findall(r"([\w-]{12}):(\d*)", reply["message"]):
+        key = f"{user}:{pub_id}"
+        papers[key] = {**known.get(key, {"title": "", "year": ""}), "citations": int(cited or 0)}
+    return papers
+
+
+def main() -> None:
+    with open("_data/socials.yml", encoding="utf-8") as f:
+        user = yaml.safe_load(f)["scholar_userid"]
     try:
-        with open(config_file, "r") as f:
-            config = yaml.safe_load(f)
-        scholar_user_id = config.get("scholar_userid")
-        if not scholar_user_id:
-            print(
-                "No 'scholar_userid' found in the configuration file. Please add 'scholar_userid' to _data/socials.yml."
-            )
-            sys.exit(1)
-        return scholar_user_id
-    except yaml.YAMLError as e:
-        print(
-            f"Error parsing YAML file {config_file}: {e}. Please check the file for correct YAML syntax."
-        )
-        sys.exit(1)
+        with open(OUTPUT_FILE, encoding="utf-8") as f:
+            saved = yaml.safe_load(f) or {}
+    except FileNotFoundError:
+        saved = {}
+    known = saved.get("papers", {})
 
-
-SCHOLAR_USER_ID: str = load_scholar_user_id()
-OUTPUT_FILE: str = "_data/citations.yml"
-
-
-def get_scholar_citations() -> None:
-    """Fetch and update Google Scholar citation data."""
-    print(f"Fetching citations for Google Scholar ID: {SCHOLAR_USER_ID}")
-    today = datetime.now().strftime("%Y-%m-%d")
-
-    # Check if the output file was already updated today
-    if os.path.exists(OUTPUT_FILE):
+    url = f"https://scholar.google.com/citations?user={user}&hl=en&pagesize=100"
+    papers = {}
+    for name, read in (
+        ("Google Scholar", lambda: from_profile(url)),
+        ("shields.io", lambda: from_shields(url, user, known)),
+    ):
         try:
-            with open(OUTPUT_FILE, "r") as f:
-                existing_data = yaml.safe_load(f)
-            if (
-                existing_data
-                and "metadata" in existing_data
-                and "last_updated" in existing_data["metadata"]
-            ):
-                print(f"Last updated on: {existing_data['metadata']['last_updated']}")
-                if existing_data["metadata"]["last_updated"] == today:
-                    print("Citations data is already up-to-date. Skipping fetch.")
-                    return
-        except Exception as e:
-            print(
-                f"Warning: Could not read existing citation data from {OUTPUT_FILE}: {e}. The file may be missing or corrupted."
-            )
+            papers = read()
+        except Exception as error:
+            print(f"{name}: {error}")
+        if sum(paper["citations"] for paper in papers.values()):
+            print(f"Read {len(papers)} papers from {name}.")
+            break
+        papers = {}
+    if not papers:
+        sys.exit("No citation counts could be read. The saved file was not changed.")
 
-    citation_data = {"metadata": {"last_updated": today}, "papers": {}}
-
-    scholarly.set_timeout(15)
-    scholarly.set_retries(3)
     try:
-        author = scholarly.search_author_id(SCHOLAR_USER_ID)
-        author_data = scholarly.fill(author)
-    except Exception as e:
-        print(
-            f"Error fetching author data from Google Scholar for user ID '{SCHOLAR_USER_ID}': {e}. Please check your internet connection and Scholar user ID."
-        )
-        sys.exit(1)
-
-    if not author_data:
-        print(
-            f"Could not fetch author data for user ID '{SCHOLAR_USER_ID}'. Please verify the Scholar user ID and try again."
-        )
-        sys.exit(1)
-
-    if "publications" not in author_data:
-        print(f"No publications found in author data for user ID '{SCHOLAR_USER_ID}'.")
-        sys.exit(1)
-
-    for pub in author_data["publications"]:
-        try:
-            pub_id = pub.get("pub_id") or pub.get("author_pub_id")
-            if not pub_id:
-                print(
-                    f"Warning: No ID found for publication: {pub.get('bib', {}).get('title', 'Unknown')}. This publication will be skipped."
-                )
-                continue
-
-            title = pub.get("bib", {}).get("title", "Unknown Title")
-            year = pub.get("bib", {}).get("pub_year", "Unknown Year")
-            citations = pub.get("num_citations", 0)
-
-            print(f"Found: {title} ({year}) - Citations: {citations}")
-
-            citation_data["papers"][pub_id] = {
-                "title": title,
-                "year": year,
-                "citations": citations,
-            }
-        except Exception as e:
-            print(
-                f"Error processing publication '{pub.get('bib', {}).get('title', 'Unknown')}': {e}. This publication will be skipped."
-            )
-
-    # Compare new data with existing data
-    if existing_data and existing_data.get("papers") == citation_data["papers"]:
-        print("No changes in citation data. Skipping file update.")
+        age = (date.today() - datetime.strptime(saved["metadata"]["last_updated"], "%Y-%m-%d").date()).days
+    except (KeyError, ValueError):
+        age = REFRESH_DAYS
+    if papers == known and age < REFRESH_DAYS:
+        print("No changes.")
         return
 
-    try:
-        with open(OUTPUT_FILE, "w") as f:
-            yaml.dump(citation_data, f, width=1000, sort_keys=True)
-        print(f"Citation data saved to {OUTPUT_FILE}")
-    except Exception as e:
-        print(
-            f"Error writing citation data to {OUTPUT_FILE}: {e}. Please check file permissions and disk space."
-        )
-        sys.exit(1)
+    data = {"metadata": {"last_updated": date.today().isoformat()}, "papers": papers}
+    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
+        yaml.dump(data, f, width=1000, sort_keys=True, allow_unicode=True)
+    print(f"Saved. Total citations: {sum(paper['citations'] for paper in papers.values())}")
 
 
 if __name__ == "__main__":
-    try:
-        get_scholar_citations()
-    except Exception as e:
-        print(f"Unexpected error: {e}")
-        sys.exit(1)
+    main()

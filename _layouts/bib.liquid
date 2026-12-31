@@ -357,45 +357,34 @@
               style="margin-bottom: 3px;"
             ></span>
           {% endif %}
-          {% if site.enable_publication_badges.google_scholar and entry.google_scholar_id == 'pending' %}
-            {% comment %} Paper not in Google Scholar yet: show "?" and link to the profile {% endcomment %}
-            <a
-              href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}&hl=en"
-              aria-label="Google Scholar link"
-              role="button"
-            >
-              <img
-                src="https://img.shields.io/badge/scholar-%3F-4285F4?logo=googlescholar&labelColor=beige"
-                alt="Google Scholar citations not available yet"
-              >
-            </a>
-          {% elsif site.enable_publication_badges.google_scholar and entry_has_google_scholar_badge %}
-            <a
-              href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user={{ site.data.socials.scholar_userid }}&citation_for_view={{ site.data.socials.scholar_userid }}:{{ entry.google_scholar_id }}"
-              aria-label="Google Scholar link"
-              role="button"
-            >
-              {% assign citation_count = 0 %}
-              {% assign scholar_id_key = site.scholar_userid | append: ':' | append: entry.google_scholar_id %}
-              {% assign publication_key = entry.google_scholar_id %}
-
-              {% if site.data.citations.papers[scholar_id_key] %}
-                {% assign citation_count = site.data.citations.papers[scholar_id_key].citations %}
-              {% elsif site.data.citations.papers[publication_key] %}
-                {% assign citation_count = site.data.citations.papers[publication_key].citations %}
-              {% else %}
-                {% for paper in site.data.citations.papers %}
-                  {% assign paper_key = paper[0] %}
-                  {% if paper_key contains entry.google_scholar_id %}
-                    {% assign citation_count = paper[1].citations %}
-                    {% break %}
-                  {% endif %}
-                {% endfor %}
-              {% endif %}
-
+          {% if site.enable_publication_badges.google_scholar and entry_has_google_scholar_badge %}
+            {% comment %}
+              google_scholar_id = {pending}: the paper is not on the Scholar profile yet. It is matched by title
+              once _data/citations.yml lists it; until then the badge shows "?" and links to the profile.
+            {% endcomment %}
+            {% assign scholar_user = site.data.socials.scholar_userid %}
+            {% assign scholar_id = entry.google_scholar_id %}
+            {% if scholar_id == 'pending' %}
+              {% assign entry_title_key = entry.title | downcase | regex_replace: '[^a-z0-9]', '' %}
+              {% for paper in site.data.citations.papers %}
+                {% assign paper_title_key = paper[1].title | downcase | regex_replace: '[^a-z0-9]', '' %}
+                {% if paper_title_key == entry_title_key %}
+                  {% assign scholar_id = paper[0] | split: ':' | last %}
+                  {% break %}
+                {% endif %}
+              {% endfor %}
+            {% endif %}
+            {% assign scholar_key = scholar_user | append: ':' | append: scholar_id %}
+            {% assign citation_count = site.data.citations.papers[scholar_key].citations | default: '%3F' %}
+            {% assign scholar_href = 'https://scholar.google.com/citations?user=' | append: scholar_user | append: '&hl=en' %}
+            {% if scholar_id != 'pending' %}
+              {% assign scholar_href = scholar_href | append: '&view_op=view_citation&citation_for_view=' | append: scholar_key %}
+            {% endif %}
+            <a href="{{ scholar_href }}" aria-label="Google Scholar link" role="button">
               <img
                 src="https://img.shields.io/badge/scholar-{{ citation_count }}-4285F4?logo=googlescholar&labelColor=beige"
-                alt="{{ citation_count }} Google Scholar citations"
+                alt="{% if citation_count == '%3F' %}Google Scholar citations not available yet{% else %}{{ citation_count }} Google Scholar citations{% endif %}"
+                data-scholar-id="{{ scholar_id }}"
               >
             </a>
           {% endif %}

@@ -14,9 +14,9 @@ social: true # includes social icons at the bottom of the page
 {% for paper in site.data.citations.papers %}{% assign total_citations = total_citations | plus: paper[1].citations %}{% endfor %}
 
 <p class="citation-summary">
-  Cited <strong>{{ total_citations }}</strong> times according to
+  Cited <strong data-scholar-total>{{ total_citations }}</strong> times according to
   <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}">Google Scholar</a>
-  (updated {{ site.data.citations.metadata.last_updated | date: "%b %-d, %Y" }}). The blue badge under each paper shows its own citation count.
+  (updated <span data-scholar-updated>{{ site.data.citations.metadata.last_updated | date: "%b %-d, %Y" }}</span>). The blue badge under each paper shows its own citation count.
 </p>
 
 <p class="reuse-note">

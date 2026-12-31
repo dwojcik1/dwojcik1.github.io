@@ -1,0 +1,43 @@
+name: Update Scholar citation counts
+
+on:
+  schedule:
+    - cron: "17 5 * * *" # every day
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "bin/update_scholar_citations.py"
+      - ".github/workflows/scholar-citations.yml"
+
+permissions:
+  contents: write
+  actions: write # needed to start the site deployment
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install pyyaml
+      - name: Read the citation counts
+        run: python bin/update_scholar_citations.py
+      - name: Save the counts and redeploy the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet _data/citations.yml; then
+            echo "Nothing to update."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update Google Scholar citations" _data/citations.yml
+          git pull --rebase
+          git push
+          # A push made by a workflow does not start other workflows, so start the deployment here.
+          gh workflow run deploy.yml --ref main

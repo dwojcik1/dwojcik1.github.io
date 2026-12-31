@@ -328,3 +328,12 @@
 {% if site.newsletter.enabled %}
   <script defer src="{{ '/assets/js/newsletter.js' | relative_url | bust_file_cache }}"></script>
 {% endif %}
+
+{% if site.enable_publication_badges.google_scholar and site.data.socials.scholar_userid %}
+  <!-- Live Google Scholar citation counts -->
+  <script
+    defer
+    src="{{ '/assets/js/scholar-live.js' | relative_url | bust_file_cache }}"
+    data-scholar-user="{{ site.data.socials.scholar_userid }}"
+  ></script>
+{% endif %}
