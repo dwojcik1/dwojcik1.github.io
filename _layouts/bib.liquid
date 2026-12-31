@@ -357,7 +357,19 @@
               style="margin-bottom: 3px;"
             ></span>
           {% endif %}
-          {% if site.enable_publication_badges.google_scholar and entry_has_google_scholar_badge %}
+          {% if site.enable_publication_badges.google_scholar and entry.google_scholar_id == 'pending' %}
+            {% comment %} Paper not in Google Scholar yet: show "?" and link to the profile {% endcomment %}
+            <a
+              href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}&hl=en"
+              aria-label="Google Scholar link"
+              role="button"
+            >
+              <img
+                src="https://img.shields.io/badge/scholar-%3F-4285F4?logo=googlescholar&labelColor=beige"
+                alt="Google Scholar citations not available yet"
+              >
+            </a>
+          {% elsif site.enable_publication_badges.google_scholar and entry_has_google_scholar_badge %}
             <a
               href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user={{ site.data.socials.scholar_userid }}&citation_for_view={{ site.data.socials.scholar_userid }}:{{ entry.google_scholar_id }}"
               aria-label="Google Scholar link"
