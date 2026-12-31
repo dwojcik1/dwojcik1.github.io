@@ -168,7 +168,7 @@ ninja.data = [{
         title: 'whatsapp',
         section: 'Socials',
         handler: () => {
-          window.open("https://wa.me/48792261096", "_blank");
+          window.open("https://wa.me/12407613596", "_blank");
         },
       },{
       id: 'light-theme',
