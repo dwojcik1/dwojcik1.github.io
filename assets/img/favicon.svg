@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="2 2 60 60">
+  <style>
+    .earth { fill: #111; }
+    .shock { fill: none; stroke: #b509ac; }
+    @media (prefers-color-scheme: dark) {
+      .earth { fill: #fff; }
+      .shock { stroke: #2fa9ce; }
+    }
+  </style>
+  <path class="shock" stroke-width="7" stroke-linecap="round" d="M34 6C6 12 6 52 34 58" />
+  <circle class="earth" cx="41" cy="32" r="15" />
+</svg>
